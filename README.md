@@ -1,7 +1,6 @@
 # Forward-volume spin-wave inverse design: code and data
 
-Code and data for N. Morrison and E. Y. Ma, *Inverse design of forward-volume spin-wave devices under a lithographic
-design rule* (submitted to Physical Review Applied).
+Code and data for N. Morrison and E. Y. Ma, *Inverse design of spin-wave devices under a lithographic design rule* (submitted to Physical Review Applied).
 
 The repository holds:
 - the frequency-domain (FDFD) and nonlinear time-domain solvers;
