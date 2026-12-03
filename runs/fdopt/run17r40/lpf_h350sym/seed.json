@@ -1,0 +1,15 @@
+{
+ "mode": "straight",
+ "inset_nm": 15.0,
+ "in_y": [
+  31,
+  66
+ ],
+ "out_y": {
+  "out": [
+   31,
+   66
+  ]
+ },
+ "n_solid_rbf": 200
+}

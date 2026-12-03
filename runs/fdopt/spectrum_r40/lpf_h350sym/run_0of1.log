@@ -1,0 +1,227 @@
+[spectrum:lpf_h350sym] 113 frequencies 2.3..3.1 GHz, drives ['even'], 0 already done
+[fdopt:lpf_h350sym] channel even (2.3 GHz, drive even): P_inc = 4.6204e-03
+[spectrum:lpf_h350sym] 2.3000 GHz even: out 0.009 R 0.989 | 3.0 s
+[fdopt:lpf_h350sym] channel even (2.31 GHz, drive even): P_inc = 4.5365e-03
+[spectrum:lpf_h350sym] 2.3100 GHz even: out 0.014 R 0.984 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.32 GHz, drive even): P_inc = 2.9247e-03
+[spectrum:lpf_h350sym] 2.3200 GHz even: out 0.030 R 0.964 | 2.0 s
+[fdopt:lpf_h350sym] channel even (2.33 GHz, drive even): P_inc = 2.3270e-03
+[spectrum:lpf_h350sym] 2.3300 GHz even: out 0.030 R 0.962 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.34 GHz, drive even): P_inc = 2.1788e-03
+[spectrum:lpf_h350sym] 2.3400 GHz even: out 0.017 R 0.978 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.35 GHz, drive even): P_inc = 2.0919e-03
+[spectrum:lpf_h350sym] 2.3500 GHz even: out 0.013 R 0.982 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.36 GHz, drive even): P_inc = 2.4307e-03
+[spectrum:lpf_h350sym] 2.3600 GHz even: out 0.014 R 0.982 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.37 GHz, drive even): P_inc = 2.7489e-03
+[spectrum:lpf_h350sym] 2.3700 GHz even: out 0.017 R 0.977 | 2.0 s
+[fdopt:lpf_h350sym] channel even (2.38 GHz, drive even): P_inc = 3.0743e-03
+[spectrum:lpf_h350sym] 2.3800 GHz even: out 0.022 R 0.970 | 2.0 s
+[fdopt:lpf_h350sym] channel even (2.39 GHz, drive even): P_inc = 3.3892e-03
+[spectrum:lpf_h350sym] 2.3900 GHz even: out 0.026 R 0.965 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.4 GHz, drive even): P_inc = 3.5374e-03
+[spectrum:lpf_h350sym] 2.4000 GHz even: out 0.027 R 0.964 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.41 GHz, drive even): P_inc = 3.6147e-03
+[spectrum:lpf_h350sym] 2.4100 GHz even: out 0.026 R 0.965 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.42 GHz, drive even): P_inc = 3.5828e-03
+[spectrum:lpf_h350sym] 2.4200 GHz even: out 0.028 R 0.963 | 2.0 s
+[fdopt:lpf_h350sym] channel even (2.43 GHz, drive even): P_inc = 3.4782e-03
+[spectrum:lpf_h350sym] 2.4300 GHz even: out 0.033 R 0.957 | 2.0 s
+[fdopt:lpf_h350sym] channel even (2.44 GHz, drive even): P_inc = 3.3515e-03
+[spectrum:lpf_h350sym] 2.4400 GHz even: out 0.042 R 0.946 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.45 GHz, drive even): P_inc = 3.2140e-03
+[spectrum:lpf_h350sym] 2.4500 GHz even: out 0.054 R 0.932 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.46 GHz, drive even): P_inc = 3.1034e-03
+[spectrum:lpf_h350sym] 2.4600 GHz even: out 0.068 R 0.916 | 2.0 s
+[fdopt:lpf_h350sym] channel even (2.47 GHz, drive even): P_inc = 3.0289e-03
+[spectrum:lpf_h350sym] 2.4700 GHz even: out 0.084 R 0.899 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.48 GHz, drive even): P_inc = 2.9924e-03
+[spectrum:lpf_h350sym] 2.4800 GHz even: out 0.107 R 0.875 | 2.0 s
+[fdopt:lpf_h350sym] channel even (2.49 GHz, drive even): P_inc = 2.9904e-03
+[spectrum:lpf_h350sym] 2.4900 GHz even: out 0.143 R 0.836 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.5 GHz, drive even): P_inc = 3.0101e-03
+[spectrum:lpf_h350sym] 2.5000 GHz even: out 0.202 R 0.773 | 2.0 s
+[fdopt:lpf_h350sym] channel even (2.51 GHz, drive even): P_inc = 3.0397e-03
+[spectrum:lpf_h350sym] 2.5100 GHz even: out 0.287 R 0.683 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.52 GHz, drive even): P_inc = 3.0676e-03
+[spectrum:lpf_h350sym] 2.5200 GHz even: out 0.397 R 0.568 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.53 GHz, drive even): P_inc = 3.0862e-03
+[spectrum:lpf_h350sym] 2.5300 GHz even: out 0.532 R 0.427 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.54 GHz, drive even): P_inc = 3.0920e-03
+[spectrum:lpf_h350sym] 2.5400 GHz even: out 0.686 R 0.268 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.55 GHz, drive even): P_inc = 3.0850e-03
+[spectrum:lpf_h350sym] 2.5500 GHz even: out 0.826 R 0.125 | 2.6 s
+[fdopt:lpf_h350sym] channel even (2.56 GHz, drive even): P_inc = 3.0683e-03
+[spectrum:lpf_h350sym] 2.5600 GHz even: out 0.911 R 0.039 | 2.0 s
+[fdopt:lpf_h350sym] channel even (2.57 GHz, drive even): P_inc = 3.0459e-03
+[spectrum:lpf_h350sym] 2.5700 GHz even: out 0.943 R 0.008 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.58 GHz, drive even): P_inc = 3.0219e-03
+[spectrum:lpf_h350sym] 2.5800 GHz even: out 0.949 R 0.002 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.582 GHz, drive even): P_inc = 3.0172e-03
+[spectrum:lpf_h350sym] 2.5820 GHz even: out 0.949 R 0.002 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.584 GHz, drive even): P_inc = 3.0126e-03
+[spectrum:lpf_h350sym] 2.5840 GHz even: out 0.949 R 0.002 | 2.5 s
+[fdopt:lpf_h350sym] channel even (2.586 GHz, drive even): P_inc = 3.0081e-03
+[spectrum:lpf_h350sym] 2.5860 GHz even: out 0.949 R 0.002 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.588 GHz, drive even): P_inc = 3.0038e-03
+[spectrum:lpf_h350sym] 2.5880 GHz even: out 0.950 R 0.002 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.59 GHz, drive even): P_inc = 2.9995e-03
+[spectrum:lpf_h350sym] 2.5900 GHz even: out 0.950 R 0.002 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.592 GHz, drive even): P_inc = 2.9954e-03
+[spectrum:lpf_h350sym] 2.5920 GHz even: out 0.950 R 0.001 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.594 GHz, drive even): P_inc = 2.9914e-03
+[spectrum:lpf_h350sym] 2.5940 GHz even: out 0.950 R 0.001 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.596 GHz, drive even): P_inc = 2.9875e-03
+[spectrum:lpf_h350sym] 2.5960 GHz even: out 0.951 R 0.000 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.598 GHz, drive even): P_inc = 2.9838e-03
+[spectrum:lpf_h350sym] 2.5980 GHz even: out 0.951 R -0.000 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.6 GHz, drive even): P_inc = 2.9803e-03
+[spectrum:lpf_h350sym] 2.6000 GHz even: out 0.951 R -0.000 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.602 GHz, drive even): P_inc = 2.9768e-03
+[spectrum:lpf_h350sym] 2.6020 GHz even: out 0.950 R -0.000 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.604 GHz, drive even): P_inc = 2.9736e-03
+[spectrum:lpf_h350sym] 2.6040 GHz even: out 0.949 R 0.000 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.606 GHz, drive even): P_inc = 2.9704e-03
+[spectrum:lpf_h350sym] 2.6060 GHz even: out 0.948 R 0.002 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.608 GHz, drive even): P_inc = 2.9674e-03
+[spectrum:lpf_h350sym] 2.6080 GHz even: out 0.945 R 0.004 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.61 GHz, drive even): P_inc = 2.9645e-03
+[spectrum:lpf_h350sym] 2.6100 GHz even: out 0.941 R 0.008 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.612 GHz, drive even): P_inc = 2.9617e-03
+[spectrum:lpf_h350sym] 2.6120 GHz even: out 0.936 R 0.013 | 2.0 s
+[fdopt:lpf_h350sym] channel even (2.614 GHz, drive even): P_inc = 2.9590e-03
+[spectrum:lpf_h350sym] 2.6140 GHz even: out 0.929 R 0.020 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.616 GHz, drive even): P_inc = 2.9564e-03
+[spectrum:lpf_h350sym] 2.6160 GHz even: out 0.920 R 0.028 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.618 GHz, drive even): P_inc = 2.9538e-03
+[spectrum:lpf_h350sym] 2.6180 GHz even: out 0.909 R 0.039 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.62 GHz, drive even): P_inc = 2.9513e-03
+[spectrum:lpf_h350sym] 2.6200 GHz even: out 0.896 R 0.052 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.63 GHz, drive even): P_inc = 2.9395e-03
+[spectrum:lpf_h350sym] 2.6300 GHz even: out 0.798 R 0.152 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.64 GHz, drive even): P_inc = 2.9276e-03
+[spectrum:lpf_h350sym] 2.6400 GHz even: out 0.655 R 0.300 | 2.5 s
+[fdopt:lpf_h350sym] channel even (2.65 GHz, drive even): P_inc = 2.9147e-03
+[spectrum:lpf_h350sym] 2.6500 GHz even: out 0.501 R 0.458 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.66 GHz, drive even): P_inc = 2.9000e-03
+[spectrum:lpf_h350sym] 2.6600 GHz even: out 0.368 R 0.597 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.67 GHz, drive even): P_inc = 2.8835e-03
+[spectrum:lpf_h350sym] 2.6700 GHz even: out 0.268 R 0.702 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.68 GHz, drive even): P_inc = 2.8656e-03
+[spectrum:lpf_h350sym] 2.6800 GHz even: out 0.197 R 0.776 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.69 GHz, drive even): P_inc = 2.8466e-03
+[spectrum:lpf_h350sym] 2.6900 GHz even: out 0.148 R 0.827 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.7 GHz, drive even): P_inc = 2.8270e-03
+[spectrum:lpf_h350sym] 2.7000 GHz even: out 0.114 R 0.863 | 2.7 s
+[fdopt:lpf_h350sym] channel even (2.71 GHz, drive even): P_inc = 2.8073e-03
+[spectrum:lpf_h350sym] 2.7100 GHz even: out 0.090 R 0.888 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.72 GHz, drive even): P_inc = 2.7876e-03
+[spectrum:lpf_h350sym] 2.7200 GHz even: out 0.073 R 0.906 | 2.1 s
+[fdopt:lpf_h350sym] channel even (2.73 GHz, drive even): P_inc = 2.7682e-03
+[spectrum:lpf_h350sym] 2.7300 GHz even: out 0.061 R 0.919 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.74 GHz, drive even): P_inc = 2.7489e-03
+[spectrum:lpf_h350sym] 2.7400 GHz even: out 0.052 R 0.929 | 2.5 s
+[fdopt:lpf_h350sym] channel even (2.75 GHz, drive even): P_inc = 2.7296e-03
+[spectrum:lpf_h350sym] 2.7500 GHz even: out 0.045 R 0.936 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.76 GHz, drive even): P_inc = 2.7104e-03
+[spectrum:lpf_h350sym] 2.7600 GHz even: out 0.040 R 0.942 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.77 GHz, drive even): P_inc = 2.6911e-03
+[spectrum:lpf_h350sym] 2.7700 GHz even: out 0.036 R 0.946 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.78 GHz, drive even): P_inc = 2.6716e-03
+[spectrum:lpf_h350sym] 2.7800 GHz even: out 0.033 R 0.949 | 2.7 s
+[fdopt:lpf_h350sym] channel even (2.782 GHz, drive even): P_inc = 2.6677e-03
+[spectrum:lpf_h350sym] 2.7820 GHz even: out 0.033 R 0.949 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.784 GHz, drive even): P_inc = 2.6638e-03
+[spectrum:lpf_h350sym] 2.7840 GHz even: out 0.032 R 0.950 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.786 GHz, drive even): P_inc = 2.6599e-03
+[spectrum:lpf_h350sym] 2.7860 GHz even: out 0.032 R 0.950 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.788 GHz, drive even): P_inc = 2.6560e-03
+[spectrum:lpf_h350sym] 2.7880 GHz even: out 0.032 R 0.950 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.79 GHz, drive even): P_inc = 2.6521e-03
+[spectrum:lpf_h350sym] 2.7900 GHz even: out 0.031 R 0.951 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.792 GHz, drive even): P_inc = 2.6481e-03
+[spectrum:lpf_h350sym] 2.7920 GHz even: out 0.031 R 0.951 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.794 GHz, drive even): P_inc = 2.6442e-03
+[spectrum:lpf_h350sym] 2.7940 GHz even: out 0.031 R 0.951 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.796 GHz, drive even): P_inc = 2.6403e-03
+[spectrum:lpf_h350sym] 2.7960 GHz even: out 0.030 R 0.952 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.798 GHz, drive even): P_inc = 2.6363e-03
+[spectrum:lpf_h350sym] 2.7980 GHz even: out 0.030 R 0.952 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.8 GHz, drive even): P_inc = 2.6324e-03
+[spectrum:lpf_h350sym] 2.8000 GHz even: out 0.030 R 0.952 | 2.6 s
+[fdopt:lpf_h350sym] channel even (2.802 GHz, drive even): P_inc = 2.6285e-03
+[spectrum:lpf_h350sym] 2.8020 GHz even: out 0.030 R 0.953 | 3.2 s
+[fdopt:lpf_h350sym] channel even (2.804 GHz, drive even): P_inc = 2.6245e-03
+[spectrum:lpf_h350sym] 2.8040 GHz even: out 0.029 R 0.953 | 2.6 s
+[fdopt:lpf_h350sym] channel even (2.806 GHz, drive even): P_inc = 2.6206e-03
+[spectrum:lpf_h350sym] 2.8060 GHz even: out 0.029 R 0.953 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.808 GHz, drive even): P_inc = 2.6167e-03
+[spectrum:lpf_h350sym] 2.8080 GHz even: out 0.029 R 0.953 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.81 GHz, drive even): P_inc = 2.6127e-03
+[spectrum:lpf_h350sym] 2.8100 GHz even: out 0.029 R 0.953 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.812 GHz, drive even): P_inc = 2.6088e-03
+[spectrum:lpf_h350sym] 2.8120 GHz even: out 0.029 R 0.953 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.814 GHz, drive even): P_inc = 2.6049e-03
+[spectrum:lpf_h350sym] 2.8140 GHz even: out 0.029 R 0.954 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.816 GHz, drive even): P_inc = 2.6010e-03
+[spectrum:lpf_h350sym] 2.8160 GHz even: out 0.029 R 0.954 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.818 GHz, drive even): P_inc = 2.5970e-03
+[spectrum:lpf_h350sym] 2.8180 GHz even: out 0.029 R 0.954 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.82 GHz, drive even): P_inc = 2.5931e-03
+[spectrum:lpf_h350sym] 2.8200 GHz even: out 0.029 R 0.954 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.83 GHz, drive even): P_inc = 2.5736e-03
+[spectrum:lpf_h350sym] 2.8300 GHz even: out 0.028 R 0.954 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.84 GHz, drive even): P_inc = 2.5541e-03
+[spectrum:lpf_h350sym] 2.8400 GHz even: out 0.029 R 0.953 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.85 GHz, drive even): P_inc = 2.5348e-03
+[spectrum:lpf_h350sym] 2.8500 GHz even: out 0.030 R 0.953 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.86 GHz, drive even): P_inc = 2.5157e-03
+[spectrum:lpf_h350sym] 2.8600 GHz even: out 0.031 R 0.951 | 2.5 s
+[fdopt:lpf_h350sym] channel even (2.87 GHz, drive even): P_inc = 2.4967e-03
+[spectrum:lpf_h350sym] 2.8700 GHz even: out 0.033 R 0.949 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.88 GHz, drive even): P_inc = 2.4778e-03
+[spectrum:lpf_h350sym] 2.8800 GHz even: out 0.035 R 0.947 | 2.5 s
+[fdopt:lpf_h350sym] channel even (2.89 GHz, drive even): P_inc = 2.4590e-03
+[spectrum:lpf_h350sym] 2.8900 GHz even: out 0.038 R 0.944 | 2.5 s
+[fdopt:lpf_h350sym] channel even (2.9 GHz, drive even): P_inc = 2.4404e-03
+[spectrum:lpf_h350sym] 2.9000 GHz even: out 0.041 R 0.940 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.91 GHz, drive even): P_inc = 2.4219e-03
+[spectrum:lpf_h350sym] 2.9100 GHz even: out 0.046 R 0.935 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.92 GHz, drive even): P_inc = 2.4036e-03
+[spectrum:lpf_h350sym] 2.9200 GHz even: out 0.052 R 0.928 | 2.2 s
+[fdopt:lpf_h350sym] channel even (2.93 GHz, drive even): P_inc = 2.3854e-03
+[spectrum:lpf_h350sym] 2.9300 GHz even: out 0.058 R 0.921 | 2.3 s
+[fdopt:lpf_h350sym] channel even (2.94 GHz, drive even): P_inc = 2.3673e-03
+[spectrum:lpf_h350sym] 2.9400 GHz even: out 0.067 R 0.911 | 2.4 s
+[fdopt:lpf_h350sym] channel even (2.95 GHz, drive even): P_inc = 2.3495e-03
+[spectrum:lpf_h350sym] 2.9500 GHz even: out 0.078 R 0.899 | 2.5 s
+[fdopt:lpf_h350sym] channel even (2.96 GHz, drive even): P_inc = 2.3318e-03
+[spectrum:lpf_h350sym] 2.9600 GHz even: out 0.091 R 0.885 | 2.9 s
+[fdopt:lpf_h350sym] channel even (2.97 GHz, drive even): P_inc = 2.3142e-03
+[spectrum:lpf_h350sym] 2.9700 GHz even: out 0.107 R 0.868 | 2.6 s
+[fdopt:lpf_h350sym] channel even (2.98 GHz, drive even): P_inc = 2.2968e-03
+[spectrum:lpf_h350sym] 2.9800 GHz even: out 0.126 R 0.846 | 2.6 s
+[fdopt:lpf_h350sym] channel even (2.99 GHz, drive even): P_inc = 2.2796e-03
+[spectrum:lpf_h350sym] 2.9900 GHz even: out 0.150 R 0.821 | 2.3 s
+[fdopt:lpf_h350sym] channel even (3 GHz, drive even): P_inc = 2.2626e-03
+[spectrum:lpf_h350sym] 3.0000 GHz even: out 0.178 R 0.790 | 2.3 s
+[fdopt:lpf_h350sym] channel even (3.01 GHz, drive even): P_inc = 2.2457e-03
+[spectrum:lpf_h350sym] 3.0100 GHz even: out 0.211 R 0.755 | 2.5 s
+[fdopt:lpf_h350sym] channel even (3.02 GHz, drive even): P_inc = 2.2290e-03
+[spectrum:lpf_h350sym] 3.0200 GHz even: out 0.248 R 0.715 | 2.3 s
+[fdopt:lpf_h350sym] channel even (3.03 GHz, drive even): P_inc = 2.2125e-03
+[spectrum:lpf_h350sym] 3.0300 GHz even: out 0.290 R 0.670 | 2.4 s
+[fdopt:lpf_h350sym] channel even (3.04 GHz, drive even): P_inc = 2.1961e-03
+[spectrum:lpf_h350sym] 3.0400 GHz even: out 0.335 R 0.623 | 2.5 s
+[fdopt:lpf_h350sym] channel even (3.05 GHz, drive even): P_inc = 2.1799e-03
+[spectrum:lpf_h350sym] 3.0500 GHz even: out 0.380 R 0.576 | 2.5 s
+[fdopt:lpf_h350sym] channel even (3.06 GHz, drive even): P_inc = 2.1655e-03
+[spectrum:lpf_h350sym] 3.0600 GHz even: out 0.423 R 0.531 | 2.3 s
+[fdopt:lpf_h350sym] channel even (3.07 GHz, drive even): P_inc = 2.1488e-03
+[spectrum:lpf_h350sym] 3.0700 GHz even: out 0.458 R 0.495 | 2.5 s
+[fdopt:lpf_h350sym] channel even (3.08 GHz, drive even): P_inc = 2.1363e-03
+[spectrum:lpf_h350sym] 3.0800 GHz even: out 0.487 R 0.465 | 2.4 s
+[fdopt:lpf_h350sym] channel even (3.09 GHz, drive even): P_inc = 2.1246e-03
+[spectrum:lpf_h350sym] 3.0900 GHz even: out 0.501 R 0.451 | 2.6 s
+[fdopt:lpf_h350sym] channel even (3.1 GHz, drive even): P_inc = 2.1118e-03
+[spectrum:lpf_h350sym] 3.1000 GHz even: out 0.510 R 0.443 | 3.1 s

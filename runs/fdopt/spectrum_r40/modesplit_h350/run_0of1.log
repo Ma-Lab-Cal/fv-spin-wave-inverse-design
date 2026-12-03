@@ -1,0 +1,583 @@
+[spectrum:modesplit_h350] 97 frequencies 2.3..3.1 GHz, drives ['m1', 'm2'], 0 already done
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.3 GHz: k = 9.2541e+06-7.00e+03j, 1.3299e+04-3.60e+06j  pencil resid 1.1e-03  A/B profile collinearity 1.0000/0.3082
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9992030485090575, 0.0007969514909425101]
+[fdopt:modesplit_h350] channel m1 (2.3 GHz, drive m1): P_inc = 1.2256e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.035893483125083e-06, 0.9999959641065168]
+[fdopt:modesplit_h350] channel m2 (2.3 GHz, drive m2): P_inc = 3.1410e-04
+[spectrum:modesplit_h350] 2.3000 GHz m1: S 0.333 N 0.042 R 0.600 | m2: S 9.033 N 4.607 R -13.848 | 53.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.31 GHz: k = 9.4174e+06-7.56e+03j, 1.4395e+04-3.44e+06j  pencil resid 1.1e-03  A/B profile collinearity 1.0000/0.4069
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9995826720847887, 0.00041732791521137305]
+[fdopt:modesplit_h350] channel m1 (2.31 GHz, drive m1): P_inc = 1.2234e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.113070765192994e-06, 0.9999968869292348]
+[fdopt:modesplit_h350] channel m2 (2.31 GHz, drive m2): P_inc = 1.9628e-04
+[spectrum:modesplit_h350] 2.3100 GHz m1: S 0.367 N 0.044 R 0.563 | m2: S 13.460 N 4.348 R -18.410 | 52.9 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.32 GHz: k = 9.5801e+06-7.80e+03j, 1.4714e+04-3.26e+06j  pencil resid 1.1e-03  A/B profile collinearity 1.0000/0.5108
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9997538385698254, 0.00024616143017459766]
+[fdopt:modesplit_h350] channel m1 (2.32 GHz, drive m1): P_inc = 1.2217e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [2.3281344129837645e-06, 0.9999976718655871]
+[fdopt:modesplit_h350] channel m2 (2.32 GHz, drive m2): P_inc = 1.4839e-04
+[spectrum:modesplit_h350] 2.3200 GHz m1: S 0.409 N 0.043 R 0.519 | m2: S 19.406 N 4.357 R -24.829 | 53.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.33 GHz: k = 9.7423e+06-7.75e+03j, 1.4985e+04-3.07e+06j  pencil resid 1.2e-03  A/B profile collinearity 1.0000/0.6242
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9998516031599185, 0.00014839684008148096]
+[fdopt:modesplit_h350] channel m1 (2.33 GHz, drive m1): P_inc = 1.2203e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.688057648171152e-06, 0.9999983119423519]
+[fdopt:modesplit_h350] channel m2 (2.33 GHz, drive m2): P_inc = 1.2862e-04
+[spectrum:modesplit_h350] 2.3300 GHz m1: S 0.485 N 0.039 R 0.445 | m2: S 28.044 N 4.540 R -34.195 | 54.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.34 GHz: k = 9.9042e+06-7.71e+03j, 1.5640e+04-2.85e+06j  pencil resid 1.3e-03  A/B profile collinearity 1.0000/0.7386
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.99990885988938, 9.114011062004002e-05]
+[fdopt:modesplit_h350] channel m1 (2.34 GHz, drive m1): P_inc = 1.2190e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.1888782259198535e-06, 0.999998811121774]
+[fdopt:modesplit_h350] channel m2 (2.34 GHz, drive m2): P_inc = 1.2803e-04
+[spectrum:modesplit_h350] 2.3400 GHz m1: S 0.591 N 0.031 R 0.342 | m2: S 39.842 N 4.925 R -47.018 | 55.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.35 GHz: k = 1.0066e+07-7.91e+03j, 1.6688e+04-2.61e+06j  pencil resid 1.4e-03  A/B profile collinearity 1.0000/0.8342
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999390907050907, 6.090929490933797e-05]
+[fdopt:modesplit_h350] channel m1 (2.35 GHz, drive m1): P_inc = 1.2177e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [8.067459303297437e-07, 0.9999991932540697]
+[fdopt:modesplit_h350] channel m2 (2.35 GHz, drive m2): P_inc = 1.5062e-04
+[spectrum:modesplit_h350] 2.3500 GHz m1: S 0.723 N 0.027 R 0.207 | m2: S 54.780 N 5.661 R -63.417 | 55.2 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.36 GHz: k = 1.0226e+07-8.25e+03j, 1.8275e+04-2.33e+06j  pencil resid 1.5e-03  A/B profile collinearity 1.0000/0.9022
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.999954904270631, 4.509572936893963e-05]
+[fdopt:modesplit_h350] channel m1 (2.36 GHz, drive m1): P_inc = 1.2162e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [5.199066418706028e-07, 0.999999480093358]
+[fdopt:modesplit_h350] channel m2 (2.36 GHz, drive m2): P_inc = 2.1034e-04
+[spectrum:modesplit_h350] 2.3600 GHz m1: S 0.837 N 0.049 R 0.061 | m2: S 68.970 N 6.415 R -78.885 | 56.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.37 GHz: k = 1.0386e+07-8.44e+03j, 2.0961e+04-2.00e+06j  pencil resid 1.6e-03  A/B profile collinearity 1.0000/0.9482
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999653653671886, 3.463463281137435e-05]
+[fdopt:modesplit_h350] channel m1 (2.37 GHz, drive m1): P_inc = 1.2150e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.1373098550059665e-07, 0.9999996862690145]
+[fdopt:modesplit_h350] channel m2 (2.37 GHz, drive m2): P_inc = 3.4955e-04
+[spectrum:modesplit_h350] 2.3700 GHz m1: S 0.800 N 0.131 R 0.012 | m2: S 68.423 N 6.020 R -77.510 | 56.9 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.38 GHz: k = 1.0545e+07-8.29e+03j, 2.6311e+04-1.58e+06j  pencil resid 1.6e-03  A/B profile collinearity 1.0000/0.9778
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999746510801142, 2.5348919885728322e-05]
+[fdopt:modesplit_h350] channel m1 (2.38 GHz, drive m1): P_inc = 1.2142e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.777729386363738e-07, 0.9999998222270613]
+[fdopt:modesplit_h350] channel m2 (2.38 GHz, drive m2): P_inc = 7.3664e-04
+[spectrum:modesplit_h350] 2.3800 GHz m1: S 0.557 N 0.255 R 0.136 | m2: S 45.183 N 3.903 R -50.582 | 57.9 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.39 GHz: k = 1.0704e+07-7.84e+03j, 4.2842e+04-9.82e+05j  pencil resid 1.2e-03  A/B profile collinearity 1.0000/0.9941
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999839579015646, 1.6042098435377786e-05]
+[fdopt:modesplit_h350] channel m1 (2.39 GHz, drive m1): P_inc = 1.2137e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.1580742250879183e-07, 0.9999998841925775]
+[fdopt:modesplit_h350] channel m2 (2.39 GHz, drive m2): P_inc = 2.6697e-03
+[spectrum:modesplit_h350] 2.3900 GHz m1: S 0.274 N 0.353 R 0.332 | m2: S 15.344 N 1.328 R -16.479 | 59.2 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.4 GHz: k = 1.0773e+07+1.26e+03j, 7.3970e+05-5.57e+05j  pencil resid 1.4e-02  A/B profile collinearity 0.6379/0.9937
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.999945792393387, 5.420760661310356e-05]
+[fdopt:modesplit_h350] channel m1 (2.4 GHz, drive m1): P_inc = 1.2229e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.00013564740214606094, 0.999864352597854]
+[fdopt:modesplit_h350] channel m2 (2.4 GHz, drive m2): P_inc = 1.2407e-01
+[spectrum:modesplit_h350] 2.4000 GHz m1: S 0.076 N 0.302 R 0.595 | m2: S 0.929 N 0.080 R -0.057 | 61.7 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.41 GHz: k = 1.0965e+07-4.54e+03j, 1.3312e+06-4.03e+05j  pencil resid 1.8e-02  A/B profile collinearity 0.6917/0.9979
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999822468261146, 1.7753173885349087e-05]
+[fdopt:modesplit_h350] channel m1 (2.41 GHz, drive m1): P_inc = 1.2160e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.0002860657843285905, 0.9997139342156715]
+[fdopt:modesplit_h350] channel m2 (2.41 GHz, drive m2): P_inc = 2.3845e-01
+[spectrum:modesplit_h350] 2.4100 GHz m1: S 0.086 N 0.430 R 0.453 | m2: S 0.225 N 0.019 R 0.744 | 62.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.42 GHz: k = 1.1167e+07-7.52e+03j, 2.1914e+06-1.26e+05j  pencil resid 1.2e-02  A/B profile collinearity 0.9360/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999958009136541, 4.199086345991478e-06]
+[fdopt:modesplit_h350] channel m1 (2.42 GHz, drive m1): P_inc = 1.2121e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.000184806799817131, 0.999815193200183]
+[fdopt:modesplit_h350] channel m2 (2.42 GHz, drive m2): P_inc = 4.1991e-01
+[spectrum:modesplit_h350] 2.4200 GHz m1: S 0.052 N 0.454 R 0.466 | m2: S 0.439 N 0.037 R 0.501 | 63.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.43 GHz: k = 1.1331e+07-8.58e+03j, 2.4132e+06+6.13e+04j  pencil resid 5.0e-03  A/B profile collinearity 0.9903/0.9996
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999935722247428, 6.427775257268796e-06]
+[fdopt:modesplit_h350] channel m1 (2.43 GHz, drive m1): P_inc = 1.2104e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.712958612852863e-05, 0.9999628704138714]
+[fdopt:modesplit_h350] channel m2 (2.43 GHz, drive m2): P_inc = 5.2186e-01
+[spectrum:modesplit_h350] 2.4300 GHz m1: S 0.037 N 0.514 R 0.420 | m2: S 0.252 N 0.020 R 0.713 | 63.6 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.44 GHz: k = 1.1487e+07-8.42e+03j, 2.7193e+06-2.98e+04j  pencil resid 3.5e-03  A/B profile collinearity 0.9950/0.9995
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999929049525276, 7.095047472461437e-06]
+[fdopt:modesplit_h350] channel m1 (2.44 GHz, drive m1): P_inc = 1.2097e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.5160572550263143e-05, 0.9999848394274498]
+[fdopt:modesplit_h350] channel m2 (2.44 GHz, drive m2): P_inc = 5.3634e-01
+[spectrum:modesplit_h350] 2.4400 GHz m1: S 0.019 N 0.548 R 0.405 | m2: S 0.290 N 0.021 R 0.671 | 64.4 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.45 GHz: k = 1.1641e+07-7.82e+03j, 3.1231e+06-2.25e+04j  pencil resid 2.5e-03  A/B profile collinearity 0.9976/0.9995
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999932709850755, 6.729014924569168e-06]
+[fdopt:modesplit_h350] channel m1 (2.45 GHz, drive m1): P_inc = 1.2094e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [7.584932412272851e-06, 0.9999924150675876]
+[fdopt:modesplit_h350] channel m2 (2.45 GHz, drive m2): P_inc = 5.8603e-01
+[spectrum:modesplit_h350] 2.4500 GHz m1: S 0.011 N 0.586 R 0.376 | m2: S 0.305 N 0.020 R 0.656 | 65.2 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.46 GHz: k = 1.1796e+07-7.70e+03j, 3.3836e+06-1.64e+04j  pencil resid 1.8e-03  A/B profile collinearity 0.9991/0.9996
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999932286211689, 6.771378831105133e-06]
+[fdopt:modesplit_h350] channel m1 (2.46 GHz, drive m1): P_inc = 1.2088e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.187294400981381e-06, 0.999996812705599]
+[fdopt:modesplit_h350] channel m2 (2.46 GHz, drive m2): P_inc = 6.1937e-01
+[spectrum:modesplit_h350] 2.4600 GHz m1: S 0.007 N 0.622 R 0.344 | m2: S 0.256 N 0.015 R 0.712 | 65.7 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.47 GHz: k = 1.1949e+07-7.49e+03j, 3.6924e+06-1.23e+04j  pencil resid 1.2e-03  A/B profile collinearity 1.0000/0.9996
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999932175243297, 6.782475670324499e-06]
+[fdopt:modesplit_h350] channel m1 (2.47 GHz, drive m1): P_inc = 1.2082e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [9.631288810133852e-08, 0.9999999036871119]
+[fdopt:modesplit_h350] channel m2 (2.47 GHz, drive m2): P_inc = 6.4991e-01
+[spectrum:modesplit_h350] 2.4700 GHz m1: S 0.004 N 0.656 R 0.312 | m2: S 0.271 N 0.013 R 0.697 | 65.6 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.48 GHz: k = 1.2102e+07-7.42e+03j, 3.9745e+06-1.40e+04j  pencil resid 1.3e-03  A/B profile collinearity 1.0000/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999933919590951, 6.608040904862985e-06]
+[fdopt:modesplit_h350] channel m1 (2.48 GHz, drive m1): P_inc = 1.2075e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.8525596254613288e-07, 0.9999998147440374]
+[fdopt:modesplit_h350] channel m2 (2.48 GHz, drive m2): P_inc = 6.7264e-01
+[spectrum:modesplit_h350] 2.4800 GHz m1: S 0.003 N 0.690 R 0.280 | m2: S 0.293 N 0.012 R 0.675 | 66.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.49 GHz: k = 1.2254e+07-7.30e+03j, 4.2381e+06-2.02e+04j  pencil resid 1.6e-03  A/B profile collinearity 0.9997/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999936899687072, 6.310031292837789e-06]
+[fdopt:modesplit_h350] channel m1 (2.49 GHz, drive m1): P_inc = 1.2069e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.1994794851775878e-06, 0.9999988005205147]
+[fdopt:modesplit_h350] channel m2 (2.49 GHz, drive m2): P_inc = 6.8956e-01
+[spectrum:modesplit_h350] 2.4900 GHz m1: S 0.002 N 0.723 R 0.248 | m2: S 0.298 N 0.010 R 0.671 | 66.7 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.5 GHz: k = 1.2405e+07-6.97e+03j, 4.4978e+06-1.22e+04j  pencil resid 1.4e-03  A/B profile collinearity 0.9999/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999940173158886, 5.982684111362158e-06]
+[fdopt:modesplit_h350] channel m1 (2.5 GHz, drive m1): P_inc = 1.2064e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [5.324937964634407e-07, 0.9999994675062036]
+[fdopt:modesplit_h350] channel m2 (2.5 GHz, drive m2): P_inc = 7.1050e-01
+[spectrum:modesplit_h350] 2.5000 GHz m1: S 0.002 N 0.756 R 0.214 | m2: S 0.322 N 0.008 R 0.648 | 67.6 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.51 GHz: k = 1.2556e+07-6.59e+03j, 4.7584e+06-1.32e+04j  pencil resid 1.4e-03  A/B profile collinearity 1.0000/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999941874875419, 5.8125124581429545e-06]
+[fdopt:modesplit_h350] channel m1 (2.51 GHz, drive m1): P_inc = 1.2060e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.360646539745265e-07, 0.999999863935346]
+[fdopt:modesplit_h350] channel m2 (2.51 GHz, drive m2): P_inc = 7.2453e-01
+[spectrum:modesplit_h350] 2.5100 GHz m1: S 0.002 N 0.788 R 0.182 | m2: S 0.362 N 0.007 R 0.608 | 68.2 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.52 GHz: k = 1.2706e+07-6.29e+03j, 5.0065e+06-1.74e+04j  pencil resid 1.5e-03  A/B profile collinearity 0.9999/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999943096263482, 5.690373651760885e-06]
+[fdopt:modesplit_h350] channel m1 (2.52 GHz, drive m1): P_inc = 1.2055e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [6.657463286506024e-07, 0.9999993342536715]
+[fdopt:modesplit_h350] channel m2 (2.52 GHz, drive m2): P_inc = 7.3521e-01
+[spectrum:modesplit_h350] 2.5200 GHz m1: S 0.003 N 0.820 R 0.150 | m2: S 0.402 N 0.006 R 0.567 | 69.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.53 GHz: k = 1.2856e+07-6.06e+03j, 5.2476e+06-1.65e+04j  pencil resid 1.5e-03  A/B profile collinearity 0.9999/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999944733781838, 5.526621816051216e-06]
+[fdopt:modesplit_h350] channel m1 (2.53 GHz, drive m1): P_inc = 1.2050e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [6.960125014263603e-07, 0.9999993039874985]
+[fdopt:modesplit_h350] channel m2 (2.53 GHz, drive m2): P_inc = 7.4711e-01
+[spectrum:modesplit_h350] 2.5300 GHz m1: S 0.003 N 0.850 R 0.120 | m2: S 0.453 N 0.005 R 0.515 | 68.9 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.54 GHz: k = 1.3004e+07-5.84e+03j, 5.4888e+06-1.43e+04j  pencil resid 1.5e-03  A/B profile collinearity 1.0000/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999946676212913, 5.332378708594607e-06]
+[fdopt:modesplit_h350] channel m1 (2.54 GHz, drive m1): P_inc = 1.2045e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [2.3533419739289447e-07, 0.9999997646658025]
+[fdopt:modesplit_h350] channel m2 (2.54 GHz, drive m2): P_inc = 7.5802e-01
+[spectrum:modesplit_h350] 2.5400 GHz m1: S 0.003 N 0.879 R 0.092 | m2: S 0.522 N 0.004 R 0.445 | 69.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.55 GHz: k = 1.3153e+07-5.61e+03j, 5.7267e+06-1.57e+04j  pencil resid 1.6e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999948549219828, 5.145078017122619e-06]
+[fdopt:modesplit_h350] channel m1 (2.55 GHz, drive m1): P_inc = 1.2040e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.659046176044067e-07, 0.9999996340953823]
+[fdopt:modesplit_h350] channel m2 (2.55 GHz, drive m2): P_inc = 7.6589e-01
+[spectrum:modesplit_h350] 2.5500 GHz m1: S 0.002 N 0.904 R 0.066 | m2: S 0.604 N 0.003 R 0.361 | 69.8 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.56 GHz: k = 1.3300e+07-5.34e+03j, 5.9584e+06-1.70e+04j  pencil resid 1.6e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999950108363796, 4.9891636204568356e-06]
+[fdopt:modesplit_h350] channel m1 (2.56 GHz, drive m1): P_inc = 1.2035e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [6.323069862320685e-07, 0.9999993676930138]
+[fdopt:modesplit_h350] channel m2 (2.56 GHz, drive m2): P_inc = 7.7327e-01
+[spectrum:modesplit_h350] 2.5600 GHz m1: S 0.002 N 0.927 R 0.044 | m2: S 0.695 N 0.002 R 0.268 | 70.6 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.57 GHz: k = 1.3447e+07-5.04e+03j, 6.1873e+06-1.65e+04j  pencil resid 1.6e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999951432930401, 4.8567069599991626e-06]
+[fdopt:modesplit_h350] channel m1 (2.57 GHz, drive m1): P_inc = 1.2031e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.828403630528548e-07, 0.999999517159637]
+[fdopt:modesplit_h350] channel m2 (2.57 GHz, drive m2): P_inc = 7.8096e-01
+[spectrum:modesplit_h350] 2.5700 GHz m1: S 0.001 N 0.944 R 0.027 | m2: S 0.789 N 0.001 R 0.172 | 71.3 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.58 GHz: k = 1.3594e+07-4.78e+03j, 6.4144e+06-1.62e+04j  pencil resid 1.6e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999952781763833, 4.72182361666062e-06]
+[fdopt:modesplit_h350] channel m1 (2.58 GHz, drive m1): P_inc = 1.2027e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.648507209169286e-07, 0.999999635149279]
+[fdopt:modesplit_h350] channel m2 (2.58 GHz, drive m2): P_inc = 7.8761e-01
+[spectrum:modesplit_h350] 2.5800 GHz m1: S 0.001 N 0.957 R 0.014 | m2: S 0.874 N 0.001 R 0.086 | 71.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.582 GHz: k = 1.3623e+07-4.72e+03j, 6.4595e+06-1.63e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999953054704647, 4.694529535341683e-06]
+[fdopt:modesplit_h350] channel m1 (2.582 GHz, drive m1): P_inc = 1.2026e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.7514694514759777e-07, 0.9999996248530549]
+[fdopt:modesplit_h350] channel m2 (2.582 GHz, drive m2): P_inc = 7.8881e-01
+[spectrum:modesplit_h350] 2.5820 GHz m1: S 0.001 N 0.959 R 0.013 | m2: S 0.889 N 0.001 R 0.072 | 70.8 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.584 GHz: k = 1.3652e+07-4.67e+03j, 6.5045e+06-1.63e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999953322050164, 4.667794983565445e-06]
+[fdopt:modesplit_h350] channel m1 (2.584 GHz, drive m1): P_inc = 1.2025e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.9283793969084595e-07, 0.9999996071620603]
+[fdopt:modesplit_h350] channel m2 (2.584 GHz, drive m2): P_inc = 7.8998e-01
+[spectrum:modesplit_h350] 2.5840 GHz m1: S 0.001 N 0.961 R 0.011 | m2: S 0.902 N 0.001 R 0.059 | 71.2 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.586 GHz: k = 1.3681e+07-4.62e+03j, 6.5493e+06-1.64e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999953579435874, 4.6420564126523795e-06]
+[fdopt:modesplit_h350] channel m1 (2.586 GHz, drive m1): P_inc = 1.2024e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.143360276034485e-07, 0.9999995856639724]
+[fdopt:modesplit_h350] channel m2 (2.586 GHz, drive m2): P_inc = 7.9114e-01
+[spectrum:modesplit_h350] 2.5860 GHz m1: S 0.001 N 0.963 R 0.009 | m2: S 0.913 N 0.001 R 0.047 | 71.7 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.588 GHz: k = 1.3711e+07-4.57e+03j, 6.5939e+06-1.65e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.999995382221999, 4.617778000918483e-06]
+[fdopt:modesplit_h350] channel m1 (2.588 GHz, drive m1): P_inc = 1.2023e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.3604402777831457e-07, 0.9999995639559722]
+[fdopt:modesplit_h350] channel m2 (2.588 GHz, drive m2): P_inc = 7.9230e-01
+[spectrum:modesplit_h350] 2.5880 GHz m1: S 0.001 N 0.964 R 0.008 | m2: S 0.924 N 0.001 R 0.036 | 72.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.59 GHz: k = 1.3740e+07-4.51e+03j, 6.6385e+06-1.65e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.999995404583329, 4.595416671127653e-06]
+[fdopt:modesplit_h350] channel m1 (2.59 GHz, drive m1): P_inc = 1.2023e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.5486274539089167e-07, 0.9999995451372546]
+[fdopt:modesplit_h350] channel m2 (2.59 GHz, drive m2): P_inc = 7.9347e-01
+[spectrum:modesplit_h350] 2.5900 GHz m1: S 0.000 N 0.965 R 0.007 | m2: S 0.932 N 0.001 R 0.027 | 71.9 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.592 GHz: k = 1.3769e+07-4.45e+03j, 6.6829e+06-1.65e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954246141923, 4.57538580772716e-06]
+[fdopt:modesplit_h350] channel m1 (2.592 GHz, drive m1): P_inc = 1.2022e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.685758623346043e-07, 0.9999995314241378]
+[fdopt:modesplit_h350] channel m2 (2.592 GHz, drive m2): P_inc = 7.9465e-01
+[spectrum:modesplit_h350] 2.5920 GHz m1: S 0.000 N 0.966 R 0.006 | m2: S 0.940 N 0.000 R 0.020 | 71.4 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.594 GHz: k = 1.3798e+07-4.39e+03j, 6.7273e+06-1.65e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954419788849, 4.558021115136096e-06]
+[fdopt:modesplit_h350] channel m1 (2.594 GHz, drive m1): P_inc = 1.2021e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.760706163670327e-07, 0.9999995239293836]
+[fdopt:modesplit_h350] channel m2 (2.594 GHz, drive m2): P_inc = 7.9583e-01
+[spectrum:modesplit_h350] 2.5940 GHz m1: S 0.000 N 0.967 R 0.005 | m2: S 0.945 N 0.000 R 0.015 | 71.4 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.596 GHz: k = 1.3827e+07-4.33e+03j, 6.7715e+06-1.64e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954564494934, 4.543550506595689e-06]
+[fdopt:modesplit_h350] channel m1 (2.596 GHz, drive m1): P_inc = 1.2020e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.77377396219924e-07, 0.9999995226226037]
+[fdopt:modesplit_h350] channel m2 (2.596 GHz, drive m2): P_inc = 7.9703e-01
+[spectrum:modesplit_h350] 2.5960 GHz m1: S 0.000 N 0.967 R 0.005 | m2: S 0.949 N 0.000 R 0.011 | 72.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.598 GHz: k = 1.3856e+07-4.27e+03j, 6.8157e+06-1.63e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.999995467929079, 4.532070920932556e-06]
+[fdopt:modesplit_h350] channel m1 (2.598 GHz, drive m1): P_inc = 1.2020e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.7353732791220963e-07, 0.999999526462672]
+[fdopt:modesplit_h350] channel m2 (2.598 GHz, drive m2): P_inc = 7.9822e-01
+[spectrum:modesplit_h350] 2.5980 GHz m1: S 0.000 N 0.968 R 0.004 | m2: S 0.952 N 0.000 R 0.008 | 72.2 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.6 GHz: k = 1.3885e+07-4.20e+03j, 6.8598e+06-1.63e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954764669687, 4.523533031241998e-06]
+[fdopt:modesplit_h350] channel m1 (2.6 GHz, drive m1): P_inc = 1.2019e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.663290894809077e-07, 0.9999995336709105]
+[fdopt:modesplit_h350] channel m2 (2.6 GHz, drive m2): P_inc = 7.9940e-01
+[spectrum:modesplit_h350] 2.6000 GHz m1: S 0.000 N 0.968 R 0.004 | m2: S 0.952 N 0.000 R 0.008 | 72.4 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.602 GHz: k = 1.3914e+07-4.13e+03j, 6.9038e+06-1.62e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954822642286, 4.517735771407768e-06]
+[fdopt:modesplit_h350] channel m1 (2.602 GHz, drive m1): P_inc = 1.2018e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.57905283555903e-07, 0.9999995420947164]
+[fdopt:modesplit_h350] channel m2 (2.602 GHz, drive m2): P_inc = 8.0056e-01
+[spectrum:modesplit_h350] 2.6020 GHz m1: S 0.000 N 0.968 R 0.004 | m2: S 0.951 N 0.000 R 0.009 | 72.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.604 GHz: k = 1.3943e+07-4.06e+03j, 6.9478e+06-1.62e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954856695888, 4.514330411021775e-06]
+[fdopt:modesplit_h350] channel m1 (2.604 GHz, drive m1): P_inc = 1.2018e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.5039636247486885e-07, 0.9999995496036375]
+[fdopt:modesplit_h350] channel m2 (2.604 GHz, drive m2): P_inc = 8.0169e-01
+[spectrum:modesplit_h350] 2.6040 GHz m1: S 0.000 N 0.967 R 0.005 | m2: S 0.948 N 0.000 R 0.012 | 72.2 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.606 GHz: k = 1.3972e+07-3.99e+03j, 6.9917e+06-1.62e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954871652221, 4.512834777936012e-06]
+[fdopt:modesplit_h350] channel m1 (2.606 GHz, drive m1): P_inc = 1.2017e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.455432166734205e-07, 0.9999995544567833]
+[fdopt:modesplit_h350] channel m2 (2.606 GHz, drive m2): P_inc = 8.0280e-01
+[spectrum:modesplit_h350] 2.6060 GHz m1: S 0.000 N 0.967 R 0.005 | m2: S 0.944 N 0.000 R 0.017 | 72.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.608 GHz: k = 1.4001e+07-3.92e+03j, 7.0355e+06-1.62e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954873435472, 4.5126564528005605e-06]
+[fdopt:modesplit_h350] channel m1 (2.608 GHz, drive m1): P_inc = 1.2017e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.44411524912358e-07, 0.9999995555884751]
+[fdopt:modesplit_h350] channel m2 (2.608 GHz, drive m2): P_inc = 8.0387e-01
+[spectrum:modesplit_h350] 2.6080 GHz m1: S 0.000 N 0.966 R 0.006 | m2: S 0.938 N 0.000 R 0.023 | 72.4 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.61 GHz: k = 1.4030e+07-3.86e+03j, 7.0791e+06-1.62e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954868754981, 4.513124501999774e-06]
+[fdopt:modesplit_h350] channel m1 (2.61 GHz, drive m1): P_inc = 1.2016e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.4722680646433454e-07, 0.9999995527731935]
+[fdopt:modesplit_h350] channel m2 (2.61 GHz, drive m2): P_inc = 8.0490e-01
+[spectrum:modesplit_h350] 2.6100 GHz m1: S 0.000 N 0.965 R 0.007 | m2: S 0.931 N 0.000 R 0.031 | 72.7 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.612 GHz: k = 1.4059e+07-3.79e+03j, 7.1227e+06-1.63e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954864725991, 4.51352740098559e-06]
+[fdopt:modesplit_h350] channel m1 (2.612 GHz, drive m1): P_inc = 1.2016e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.5334962493151906e-07, 0.999999546650375]
+[fdopt:modesplit_h350] channel m2 (2.612 GHz, drive m2): P_inc = 8.0591e-01
+[spectrum:modesplit_h350] 2.6120 GHz m1: S 0.000 N 0.964 R 0.008 | m2: S 0.922 N 0.000 R 0.040 | 72.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.614 GHz: k = 1.4088e+07-3.73e+03j, 7.1661e+06-1.63e+04j  pencil resid 1.8e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954868445136, 4.5131554864221484e-06]
+[fdopt:modesplit_h350] channel m1 (2.614 GHz, drive m1): P_inc = 1.2015e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.613896331843219e-07, 0.9999995386103668]
+[fdopt:modesplit_h350] channel m2 (2.614 GHz, drive m2): P_inc = 8.0689e-01
+[spectrum:modesplit_h350] 2.6140 GHz m1: S 0.000 N 0.963 R 0.009 | m2: S 0.912 N 0.000 R 0.050 | 72.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.616 GHz: k = 1.4116e+07-3.67e+03j, 7.2094e+06-1.64e+04j  pencil resid 1.8e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954886547777, 4.5113452221759646e-06]
+[fdopt:modesplit_h350] channel m1 (2.616 GHz, drive m1): P_inc = 1.2014e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.6943628135830225e-07, 0.9999995305637187]
+[fdopt:modesplit_h350] channel m2 (2.616 GHz, drive m2): P_inc = 8.0786e-01
+[spectrum:modesplit_h350] 2.6160 GHz m1: S 0.000 N 0.961 R 0.011 | m2: S 0.901 N 0.000 R 0.061 | 72.4 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.618 GHz: k = 1.4145e+07-3.61e+03j, 7.2526e+06-1.65e+04j  pencil resid 1.8e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954924771483, 4.507522851741143e-06]
+[fdopt:modesplit_h350] channel m1 (2.618 GHz, drive m1): P_inc = 1.2014e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.753693486617284e-07, 0.9999995246306513]
+[fdopt:modesplit_h350] channel m2 (2.618 GHz, drive m2): P_inc = 8.0882e-01
+[spectrum:modesplit_h350] 2.6180 GHz m1: S 0.000 N 0.959 R 0.013 | m2: S 0.889 N 0.000 R 0.073 | 73.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.62 GHz: k = 1.4174e+07-3.55e+03j, 7.2956e+06-1.65e+04j  pencil resid 1.8e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954987560739, 4.5012439260778284e-06]
+[fdopt:modesplit_h350] channel m1 (2.62 GHz, drive m1): P_inc = 1.2013e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.772020461889494e-07, 0.9999995227979538]
+[fdopt:modesplit_h350] channel m2 (2.62 GHz, drive m2): P_inc = 8.0979e-01
+[spectrum:modesplit_h350] 2.6200 GHz m1: S 0.000 N 0.958 R 0.015 | m2: S 0.876 N 0.000 R 0.087 | 72.9 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.63 GHz: k = 1.4318e+07-3.33e+03j, 7.5093e+06-1.60e+04j  pencil resid 1.9e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999955700665247, 4.429933475243159e-06]
+[fdopt:modesplit_h350] channel m1 (2.63 GHz, drive m1): P_inc = 1.2010e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.99143046159373e-07, 0.9999996008569537]
+[fdopt:modesplit_h350] channel m2 (2.63 GHz, drive m2): P_inc = 8.1491e-01
+[spectrum:modesplit_h350] 2.6300 GHz m1: S 0.000 N 0.946 R 0.027 | m2: S 0.805 N 0.000 R 0.160 | 74.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.64 GHz: k = 1.4461e+07-3.13e+03j, 7.7218e+06-1.48e+04j  pencil resid 1.9e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999956652593978, 4.334740602348566e-06]
+[fdopt:modesplit_h350] channel m1 (2.64 GHz, drive m1): P_inc = 1.2006e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.0898360392850677e-07, 0.9999996910163961]
+[fdopt:modesplit_h350] channel m2 (2.64 GHz, drive m2): P_inc = 8.2028e-01
+[spectrum:modesplit_h350] 2.6400 GHz m1: S 0.000 N 0.930 R 0.042 | m2: S 0.729 N 0.000 R 0.238 | 74.3 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.65 GHz: k = 1.4603e+07-2.83e+03j, 7.9329e+06-1.45e+04j  pencil resid 1.9e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999956804446071, 4.319555392863031e-06]
+[fdopt:modesplit_h350] channel m1 (2.65 GHz, drive m1): P_inc = 1.2004e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.007726788094632e-07, 0.9999995992273213]
+[fdopt:modesplit_h350] channel m2 (2.65 GHz, drive m2): P_inc = 8.2495e-01
+[spectrum:modesplit_h350] 2.6500 GHz m1: S 0.000 N 0.911 R 0.061 | m2: S 0.657 N 0.000 R 0.311 | 74.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.66 GHz: k = 1.4745e+07-2.43e+03j, 8.1408e+06-1.51e+04j  pencil resid 2.0e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999955652238774, 4.434776122447933e-06]
+[fdopt:modesplit_h350] channel m1 (2.66 GHz, drive m1): P_inc = 1.2002e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.575725034725487e-07, 0.9999995424274966]
+[fdopt:modesplit_h350] channel m2 (2.66 GHz, drive m2): P_inc = 8.2903e-01
+[spectrum:modesplit_h350] 2.6600 GHz m1: S 0.000 N 0.890 R 0.082 | m2: S 0.594 N 0.000 R 0.376 | 75.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.67 GHz: k = 1.4886e+07-2.01e+03j, 8.3458e+06-1.46e+04j  pencil resid 2.0e-03  A/B profile collinearity 0.9999/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.999995393002897, 4.606997103124174e-06]
+[fdopt:modesplit_h350] channel m1 (2.67 GHz, drive m1): P_inc = 1.2001e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [2.853694293874931e-07, 0.9999997146305707]
+[fdopt:modesplit_h350] channel m2 (2.67 GHz, drive m2): P_inc = 8.3366e-01
+[spectrum:modesplit_h350] 2.6700 GHz m1: S 0.000 N 0.868 R 0.104 | m2: S 0.541 N 0.000 R 0.430 | 75.7 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.68 GHz: k = 1.5027e+07-1.70e+03j, 8.5498e+06-1.29e+04j  pencil resid 2.1e-03  A/B profile collinearity 1.0000/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999952838423485, 4.716157651530205e-06]
+[fdopt:modesplit_h350] channel m1 (2.68 GHz, drive m1): P_inc = 1.1999e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.6407656919388642e-07, 0.9999998359234308]
+[fdopt:modesplit_h350] channel m2 (2.68 GHz, drive m2): P_inc = 8.3883e-01
+[spectrum:modesplit_h350] 2.6800 GHz m1: S 0.001 N 0.845 R 0.127 | m2: S 0.497 N 0.000 R 0.474 | 76.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.69 GHz: k = 1.5167e+07-1.55e+03j, 8.7531e+06-1.20e+04j  pencil resid 2.2e-03  A/B profile collinearity 0.9999/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999952702030644, 4.7297969355699215e-06]
+[fdopt:modesplit_h350] channel m1 (2.69 GHz, drive m1): P_inc = 1.1997e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [2.757980584026303e-07, 0.9999997242019416]
+[fdopt:modesplit_h350] channel m2 (2.69 GHz, drive m2): P_inc = 8.4336e-01
+[spectrum:modesplit_h350] 2.6900 GHz m1: S 0.002 N 0.822 R 0.149 | m2: S 0.463 N 0.000 R 0.509 | 76.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.7 GHz: k = 1.5307e+07-1.46e+03j, 8.9540e+06-1.25e+04j  pencil resid 2.2e-03  A/B profile collinearity 0.9999/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999952638892093, 4.736110790574813e-06]
+[fdopt:modesplit_h350] channel m1 (2.7 GHz, drive m1): P_inc = 1.1993e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.2727632851783785e-07, 0.9999996727236714]
+[fdopt:modesplit_h350] channel m2 (2.7 GHz, drive m2): P_inc = 8.4707e-01
+[spectrum:modesplit_h350] 2.7000 GHz m1: S 0.003 N 0.800 R 0.170 | m2: S 0.436 N 0.000 R 0.536 | 76.3 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.71 GHz: k = 1.5446e+07-1.28e+03j, 9.1516e+06-1.26e+04j  pencil resid 2.3e-03  A/B profile collinearity 1.0000/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999951496855028, 4.850314497132808e-06]
+[fdopt:modesplit_h350] channel m1 (2.71 GHz, drive m1): P_inc = 1.1990e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.6179245740878415e-07, 0.9999998382075426]
+[fdopt:modesplit_h350] channel m2 (2.71 GHz, drive m2): P_inc = 8.5107e-01
+[spectrum:modesplit_h350] 2.7100 GHz m1: S 0.006 N 0.779 R 0.189 | m2: S 0.417 N 0.001 R 0.555 | 77.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.72 GHz: k = 1.5584e+07-1.00e+03j, 9.3475e+06-1.13e+04j  pencil resid 2.3e-03  A/B profile collinearity 1.0000/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999949024844288, 5.09751557125146e-06]
+[fdopt:modesplit_h350] channel m1 (2.72 GHz, drive m1): P_inc = 1.1988e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [5.794602836587593e-08, 0.9999999420539716]
+[fdopt:modesplit_h350] channel m2 (2.72 GHz, drive m2): P_inc = 8.5586e-01
+[spectrum:modesplit_h350] 2.7200 GHz m1: S 0.009 N 0.759 R 0.206 | m2: S 0.405 N 0.001 R 0.568 | 77.7 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.73 GHz: k = 1.5722e+07-7.07e+02j, 9.5431e+06-9.89e+03j  pencil resid 2.4e-03  A/B profile collinearity 1.0000/0.9996
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999946144653367, 5.385534663215566e-06]
+[fdopt:modesplit_h350] channel m1 (2.73 GHz, drive m1): P_inc = 1.1987e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.4523720446514107e-07, 0.9999998547627956]
+[fdopt:modesplit_h350] channel m2 (2.73 GHz, drive m2): P_inc = 8.6049e-01
+[spectrum:modesplit_h350] 2.7300 GHz m1: S 0.013 N 0.740 R 0.221 | m2: S 0.398 N 0.001 R 0.574 | 77.6 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.74 GHz: k = 1.5860e+07-5.52e+02j, 9.7373e+06-9.88e+03j  pencil resid 2.5e-03  A/B profile collinearity 1.0000/0.9996
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999944132782123, 5.586721787726164e-06]
+[fdopt:modesplit_h350] channel m1 (2.74 GHz, drive m1): P_inc = 1.1985e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.776329416223177e-07, 0.9999998223670583]
+[fdopt:modesplit_h350] channel m2 (2.74 GHz, drive m2): P_inc = 8.6420e-01
+[spectrum:modesplit_h350] 2.7400 GHz m1: S 0.018 N 0.723 R 0.232 | m2: S 0.397 N 0.001 R 0.575 | 77.6 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.75 GHz: k = 1.5997e+07-6.06e+02j, 9.9288e+06-1.05e+04j  pencil resid 2.6e-03  A/B profile collinearity 1.0000/0.9996
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999943476274188, 5.652372581206442e-06]
+[fdopt:modesplit_h350] channel m1 (2.75 GHz, drive m1): P_inc = 1.1981e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [7.026627129832268e-08, 0.9999999297337286]
+[fdopt:modesplit_h350] channel m2 (2.75 GHz, drive m2): P_inc = 8.6760e-01
+[spectrum:modesplit_h350] 2.7500 GHz m1: S 0.026 N 0.707 R 0.240 | m2: S 0.401 N 0.001 R 0.570 | 78.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.76 GHz: k = 1.6133e+07-8.08e+02j, 1.0118e+07-1.03e+04j  pencil resid 2.7e-03  A/B profile collinearity 1.0000/0.9996
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999943461495451, 5.653850454935107e-06]
+[fdopt:modesplit_h350] channel m1 (2.76 GHz, drive m1): P_inc = 1.1975e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [5.3813482544094434e-08, 0.9999999461865173]
+[fdopt:modesplit_h350] channel m2 (2.76 GHz, drive m2): P_inc = 8.7157e-01
+[spectrum:modesplit_h350] 2.7600 GHz m1: S 0.037 N 0.692 R 0.244 | m2: S 0.412 N 0.001 R 0.560 | 78.8 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.77 GHz: k = 1.6269e+07-1.03e+03j, 1.0306e+07-9.31e+03j  pencil resid 2.7e-03  A/B profile collinearity 1.0000/0.9996
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999943040208453, 5.69597915467444e-06]
+[fdopt:modesplit_h350] channel m1 (2.77 GHz, drive m1): P_inc = 1.1970e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.805171215957948e-07, 0.9999998194828783]
+[fdopt:modesplit_h350] channel m2 (2.77 GHz, drive m2): P_inc = 8.7589e-01
+[spectrum:modesplit_h350] 2.7700 GHz m1: S 0.052 N 0.677 R 0.244 | m2: S 0.427 N 0.001 R 0.544 | 79.3 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.78 GHz: k = 1.6404e+07-1.22e+03j, 1.0493e+07-8.86e+03j  pencil resid 2.8e-03  A/B profile collinearity 0.9999/0.9995
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999942205007957, 5.779499204384402e-06]
+[fdopt:modesplit_h350] channel m1 (2.78 GHz, drive m1): P_inc = 1.1964e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [2.3078998172493924e-07, 0.9999997692100182]
+[fdopt:modesplit_h350] channel m2 (2.78 GHz, drive m2): P_inc = 8.7967e-01
+[spectrum:modesplit_h350] 2.7800 GHz m1: S 0.071 N 0.659 R 0.241 | m2: S 0.447 N 0.001 R 0.523 | 80.8 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.79 GHz: k = 1.6539e+07-1.41e+03j, 1.0679e+07-9.52e+03j  pencil resid 2.8e-03  A/B profile collinearity 1.0000/0.9995
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999942455679759, 5.754432024048301e-06]
+[fdopt:modesplit_h350] channel m1 (2.79 GHz, drive m1): P_inc = 1.1959e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.96644691876549e-07, 0.9999998033553081]
+[fdopt:modesplit_h350] channel m2 (2.79 GHz, drive m2): P_inc = 8.8274e-01
+[spectrum:modesplit_h350] 2.7900 GHz m1: S 0.098 N 0.637 R 0.236 | m2: S 0.468 N 0.001 R 0.501 | 81.6 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.8 GHz: k = 1.6674e+07-1.76e+03j, 1.0863e+07-1.04e+04j  pencil resid 2.9e-03  A/B profile collinearity 0.9999/0.9995
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999945897568097, 5.410243190306491e-06]
+[fdopt:modesplit_h350] channel m1 (2.8 GHz, drive m1): P_inc = 1.1954e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [3.449317483715956e-07, 0.9999996550682516]
+[fdopt:modesplit_h350] channel m2 (2.8 GHz, drive m2): P_inc = 8.8573e-01
+[spectrum:modesplit_h350] 2.8000 GHz m1: S 0.131 N 0.607 R 0.232 | m2: S 0.483 N 0.002 R 0.484 | 80.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.81 GHz: k = 1.6809e+07-2.39e+03j, 1.1045e+07-1.07e+04j  pencil resid 2.8e-03  A/B profile collinearity 0.9998/0.9996
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999953954299169, 4.6045700831576124e-06]
+[fdopt:modesplit_h350] channel m1 (2.81 GHz, drive m1): P_inc = 1.1947e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [7.129063212873297e-07, 0.9999992870936787]
+[fdopt:modesplit_h350] channel m2 (2.81 GHz, drive m2): P_inc = 8.8900e-01
+[spectrum:modesplit_h350] 2.8100 GHz m1: S 0.168 N 0.565 R 0.236 | m2: S 0.479 N 0.004 R 0.484 | 82.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.82 GHz: k = 1.6943e+07-3.37e+03j, 1.1226e+07-1.08e+04j  pencil resid 2.7e-03  A/B profile collinearity 0.9998/0.9997
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999966855632221, 3.3144367779954262e-06]
+[fdopt:modesplit_h350] channel m1 (2.82 GHz, drive m1): P_inc = 1.1939e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.045153191927926e-06, 0.999998954846808]
+[fdopt:modesplit_h350] channel m2 (2.82 GHz, drive m2): P_inc = 8.9213e-01
+[spectrum:modesplit_h350] 2.8200 GHz m1: S 0.199 N 0.515 R 0.255 | m2: S 0.442 N 0.009 R 0.515 | 81.7 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.83 GHz: k = 1.7078e+07-4.75e+03j, 1.1406e+07-1.16e+04j  pencil resid 2.7e-03  A/B profile collinearity 0.9997/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999982792634239, 1.720736576076689e-06]
+[fdopt:modesplit_h350] channel m1 (2.83 GHz, drive m1): P_inc = 1.1929e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [1.3784447604960976e-06, 0.9999986215552394]
+[fdopt:modesplit_h350] channel m2 (2.83 GHz, drive m2): P_inc = 8.9456e-01
+[spectrum:modesplit_h350] 2.8300 GHz m1: S 0.214 N 0.467 R 0.289 | m2: S 0.367 N 0.018 R 0.581 | 82.2 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.84 GHz: k = 1.7212e+07-6.85e+03j, 1.1585e+07-1.35e+04j  pencil resid 3.3e-03  A/B profile collinearity 0.9995/0.9999
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999989675513729, 1.0324486271905428e-06]
+[fdopt:modesplit_h350] channel m1 (2.84 GHz, drive m1): P_inc = 1.1916e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [2.328382479928607e-06, 0.99999767161752]
+[fdopt:modesplit_h350] channel m2 (2.84 GHz, drive m2): P_inc = 8.9647e-01
+[spectrum:modesplit_h350] 2.8400 GHz m1: S 0.204 N 0.437 R 0.328 | m2: S 0.272 N 0.030 R 0.665 | 81.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.85 GHz: k = 1.7347e+07-1.09e+04j, 1.1759e+07-1.64e+04j  pencil resid 6.4e-03  A/B profile collinearity 0.9987/0.9992
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999919987764778, 8.00122352203316e-06]
+[fdopt:modesplit_h350] channel m1 (2.85 GHz, drive m1): P_inc = 1.1888e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [5.563455054396728e-06, 0.9999944365449457]
+[fdopt:modesplit_h350] channel m2 (2.85 GHz, drive m2): P_inc = 8.9945e-01
+[spectrum:modesplit_h350] 2.8500 GHz m1: S 0.178 N 0.435 R 0.357 | m2: S 0.183 N 0.043 R 0.740 | 82.4 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.86 GHz: k = 1.7463e+07-2.25e+04j, 1.1914e+07-2.27e+04j  pencil resid 1.7e-02  A/B profile collinearity 0.9904/0.9923
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999232296694276, 7.677033057227632e-05]
+[fdopt:modesplit_h350] channel m1 (2.86 GHz, drive m1): P_inc = 1.1765e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.2011039440774914e-05, 0.9999579889605592]
+[fdopt:modesplit_h350] channel m2 (2.86 GHz, drive m2): P_inc = 9.1464e-01
+[spectrum:modesplit_h350] 2.8600 GHz m1: S 0.145 N 0.456 R 0.369 | m2: S 0.116 N 0.058 R 0.791 | 83.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.87 GHz: k = 1.7159e+07-8.23e+04j, 1.1676e+07-6.80e+04j  pencil resid 7.9e-02  A/B profile collinearity 0.4613/0.5984
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9797583766686652, 0.02024162333133494]
+[fdopt:modesplit_h350] channel m1 (2.87 GHz, drive m1): P_inc = 1.0648e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.009033640126722867, 0.9909663598732771]
+[fdopt:modesplit_h350] channel m2 (2.87 GHz, drive m2): P_inc = 2.6521e+00
+[spectrum:modesplit_h350] 2.8700 GHz m1: S 0.122 N 0.521 R 0.328 | m2: S 0.078 N 0.072 R 0.814 | 84.9 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.88 GHz: k = 1.5184e+07-3.86e+04j, 4.1326e+06-3.16e+05j  pencil resid 5.1e-01  A/B profile collinearity 0.0256/0.2660
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9146837030979849, 0.08531629690201505]
+[fdopt:modesplit_h350] channel m1 (2.88 GHz, drive m1): P_inc = 6.1230e+01
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.9077742174283895, 0.09222578257161043]
+[fdopt:modesplit_h350] channel m2 (2.88 GHz, drive m2): P_inc = 1.7722e+02
+[spectrum:modesplit_h350] 2.8800 GHz m1: S 0.050 N 0.199 R 0.716 | m2: S 0.034 N 0.120 R 0.810 | 87.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.89 GHz: k = 1.5821e+07+1.28e+04j, 8.2613e+06-7.29e+04j  pencil resid 3.6e-01  A/B profile collinearity 0.0246/0.1793
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.6630965544008527, 0.3369034455991473]
+[fdopt:modesplit_h350] channel m1 (2.89 GHz, drive m1): P_inc = 7.4180e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.5904675127604364, 0.40953248723956365]
+[fdopt:modesplit_h350] channel m2 (2.89 GHz, drive m2): P_inc = 8.1218e+01
+[spectrum:modesplit_h350] 2.8900 GHz m1: S 0.049 N 0.298 R 0.617 | m2: S 0.033 N 0.109 R 0.820 | 88.3 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.9 GHz: k = 1.6634e+07+2.58e+04j, 1.0673e+07-5.11e+04j  pencil resid 2.1e-01  A/B profile collinearity 0.1066/0.2133
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5589241362021605, 0.4410758637978395]
+[fdopt:modesplit_h350] channel m1 (2.9 GHz, drive m1): P_inc = 2.5569e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.19418612541087432, 0.8058138745891257]
+[fdopt:modesplit_h350] channel m2 (2.9 GHz, drive m2): P_inc = 3.0313e+01
+[spectrum:modesplit_h350] 2.9000 GHz m1: S 0.050 N 0.391 R 0.527 | m2: S 0.019 N 0.119 R 0.824 | 89.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.91 GHz: k = 1.6755e+07+2.73e+04j, 1.0718e+07+6.92e+03j  pencil resid 2.2e-01  A/B profile collinearity 0.0963/0.2153
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5769231257554239, 0.42307687424457613]
+[fdopt:modesplit_h350] channel m1 (2.91 GHz, drive m1): P_inc = 2.6223e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.22339510833776935, 0.7766048916622306]
+[fdopt:modesplit_h350] channel m2 (2.91 GHz, drive m2): P_inc = 3.2278e+01
+[spectrum:modesplit_h350] 2.9100 GHz m1: S 0.053 N 0.339 R 0.574 | m2: S 0.029 N 0.122 R 0.808 | 89.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.92 GHz: k = 1.6725e+07+2.42e+04j, 1.0332e+07+3.67e+04j  pencil resid 2.6e-01  A/B profile collinearity 0.0680/0.2047
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5766283478476099, 0.4233716521523901]
+[fdopt:modesplit_h350] channel m1 (2.92 GHz, drive m1): P_inc = 3.5156e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.3374331560859097, 0.6625668439140902]
+[fdopt:modesplit_h350] channel m2 (2.92 GHz, drive m2): P_inc = 4.2602e+01
+[spectrum:modesplit_h350] 2.9200 GHz m1: S 0.052 N 0.230 R 0.684 | m2: S 0.038 N 0.106 R 0.815 | 89.2 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.93 GHz: k = 1.6832e+07+1.51e+04j, 1.0325e+07+2.79e+04j  pencil resid 2.6e-01  A/B profile collinearity 0.0600/0.2032
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5801665257716123, 0.41983347422838774]
+[fdopt:modesplit_h350] channel m1 (2.93 GHz, drive m1): P_inc = 3.8706e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.37241568347658827, 0.6275843165234117]
+[fdopt:modesplit_h350] channel m2 (2.93 GHz, drive m2): P_inc = 4.5386e+01
+[spectrum:modesplit_h350] 2.9300 GHz m1: S 0.068 N 0.135 R 0.763 | m2: S 0.070 N 0.078 R 0.807 | 89.7 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.94 GHz: k = 1.7019e+07+8.13e+03j, 1.0602e+07+3.28e+04j  pencil resid 2.6e-01  A/B profile collinearity 0.0613/0.2044
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5757546169205273, 0.42424538307947274]
+[fdopt:modesplit_h350] channel m1 (2.94 GHz, drive m1): P_inc = 3.7138e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.35430115158113007, 0.6456988484188699]
+[fdopt:modesplit_h350] channel m2 (2.94 GHz, drive m2): P_inc = 4.4077e+01
+[spectrum:modesplit_h350] 2.9400 GHz m1: S 0.070 N 0.077 R 0.820 | m2: S 0.104 N 0.007 R 0.835 | 90.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.95 GHz: k = 1.7191e+07-3.63e+02j, 1.0853e+07+3.21e+04j  pencil resid 2.5e-01  A/B profile collinearity 0.0611/0.2042
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5711271979286948, 0.42887280207130524]
+[fdopt:modesplit_h350] channel m1 (2.95 GHz, drive m1): P_inc = 3.6313e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.3412696483479646, 0.6587303516520353]
+[fdopt:modesplit_h350] channel m2 (2.95 GHz, drive m2): P_inc = 4.3606e+01
+[spectrum:modesplit_h350] 2.9500 GHz m1: S 0.048 N 0.082 R 0.839 | m2: S 0.052 N 0.067 R 0.828 | 91.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.96 GHz: k = 1.7337e+07-6.67e+03j, 1.1024e+07+3.38e+04j  pencil resid 2.5e-01  A/B profile collinearity 0.0583/0.2024
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5671882573641388, 0.4328117426358612]
+[fdopt:modesplit_h350] channel m1 (2.96 GHz, drive m1): P_inc = 3.7430e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.34434835822581766, 0.6556516417741823]
+[fdopt:modesplit_h350] channel m2 (2.96 GHz, drive m2): P_inc = 4.4895e+01
+[spectrum:modesplit_h350] 2.9600 GHz m1: S 0.038 N 0.061 R 0.870 | m2: S 0.013 N 0.150 R 0.793 | 91.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.97 GHz: k = 1.7471e+07-1.19e+04j, 1.1160e+07+3.29e+04j  pencil resid 2.5e-01  A/B profile collinearity 0.0547/0.1993
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5619362874581457, 0.4380637125418544]
+[fdopt:modesplit_h350] channel m1 (2.97 GHz, drive m1): P_inc = 3.9756e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.3535529681799435, 0.6464470318200566]
+[fdopt:modesplit_h350] channel m2 (2.97 GHz, drive m2): P_inc = 4.7109e+01
+[spectrum:modesplit_h350] 2.9700 GHz m1: S 0.034 N 0.032 R 0.903 | m2: S 0.004 N 0.177 R 0.779 | 90.6 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.98 GHz: k = 1.7605e+07-1.62e+04j, 1.1299e+07+2.78e+04j  pencil resid 2.5e-01  A/B profile collinearity 0.0515/0.1956
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5553602509211673, 0.44463974907883275]
+[fdopt:modesplit_h350] channel m1 (2.98 GHz, drive m1): P_inc = 4.2472e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.3613966348997955, 0.6386033651002043]
+[fdopt:modesplit_h350] channel m2 (2.98 GHz, drive m2): P_inc = 4.9580e+01
+[spectrum:modesplit_h350] 2.9800 GHz m1: S 0.032 N 0.010 R 0.926 | m2: S 0.003 N 0.183 R 0.776 | 91.1 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.99 GHz: k = 1.7745e+07-1.89e+04j, 1.1462e+07+2.47e+04j  pencil resid 2.4e-01  A/B profile collinearity 0.0493/0.1924
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5490202357492672, 0.4509797642507328]
+[fdopt:modesplit_h350] channel m1 (2.99 GHz, drive m1): P_inc = 4.4630e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.3642373103257641, 0.6357626896742358]
+[fdopt:modesplit_h350] channel m2 (2.99 GHz, drive m2): P_inc = 5.1608e+01
+[spectrum:modesplit_h350] 2.9900 GHz m1: S 0.029 N 0.001 R 0.939 | m2: S 0.004 N 0.183 R 0.777 | 91.9 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 3 GHz: k = 1.7889e+07-2.08e+04j, 1.1643e+07+2.19e+04j  pencil resid 2.4e-01  A/B profile collinearity 0.0480/0.1899
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5427860351393201, 0.4572139648606799]
+[fdopt:modesplit_h350] channel m1 (3 GHz, drive m1): P_inc = 4.6229e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.3634064846726708, 0.6365935153273293]
+[fdopt:modesplit_h350] channel m2 (3 GHz, drive m2): P_inc = 5.3130e+01
+[spectrum:modesplit_h350] 3.0000 GHz m1: S 0.025 N 0.001 R 0.943 | m2: S 0.005 N 0.180 R 0.780 | 92.2 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 3.01 GHz: k = 1.8032e+07-2.20e+04j, 1.1823e+07+1.85e+04j  pencil resid 2.4e-01  A/B profile collinearity 0.0469/0.1876
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5368417029748357, 0.4631582970251643]
+[fdopt:modesplit_h350] channel m1 (3.01 GHz, drive m1): P_inc = 4.7809e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.36236315765671734, 0.6376368423432827]
+[fdopt:modesplit_h350] channel m2 (3.01 GHz, drive m2): P_inc = 5.4557e+01
+[spectrum:modesplit_h350] 3.0100 GHz m1: S 0.020 N 0.009 R 0.940 | m2: S 0.007 N 0.176 R 0.781 | 92.5 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 3.02 GHz: k = 1.8173e+07-2.21e+04j, 1.1998e+07+1.57e+04j  pencil resid 2.4e-01  A/B profile collinearity 0.0460/0.1855
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5313993005701779, 0.46860069942982213]
+[fdopt:modesplit_h350] channel m1 (3.02 GHz, drive m1): P_inc = 4.9491e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.36188927619209976, 0.6381107238079002]
+[fdopt:modesplit_h350] channel m2 (3.02 GHz, drive m2): P_inc = 5.5980e+01
+[spectrum:modesplit_h350] 3.0200 GHz m1: S 0.014 N 0.025 R 0.930 | m2: S 0.015 N 0.172 R 0.777 | 92.9 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 3.03 GHz: k = 1.8314e+07-2.16e+04j, 1.2171e+07+1.30e+04j  pencil resid 2.3e-01  A/B profile collinearity 0.0454/0.1836
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5263296171257044, 0.47367038287429575]
+[fdopt:modesplit_h350] channel m1 (3.03 GHz, drive m1): P_inc = 5.1150e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.36134101443583, 0.63865898556417]
+[fdopt:modesplit_h350] channel m2 (3.03 GHz, drive m2): P_inc = 5.7289e+01
+[spectrum:modesplit_h350] 3.0300 GHz m1: S 0.027 N 0.042 R 0.900 | m2: S 0.069 N 0.149 R 0.747 | 94.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 3.04 GHz: k = 1.8455e+07-2.06e+04j, 1.2345e+07+1.05e+04j  pencil resid 2.3e-01  A/B profile collinearity 0.0449/0.1820
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5217035835916303, 0.4782964164083696]
+[fdopt:modesplit_h350] channel m1 (3.04 GHz, drive m1): P_inc = 5.2647e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.36037281572776525, 0.6396271842722349]
+[fdopt:modesplit_h350] channel m2 (3.04 GHz, drive m2): P_inc = 5.8381e+01
+[spectrum:modesplit_h350] 3.0400 GHz m1: S 0.044 N 0.058 R 0.867 | m2: S 0.111 N 0.134 R 0.721 | 94.4 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 3.05 GHz: k = 1.8595e+07-1.92e+04j, 1.2520e+07+8.59e+03j  pencil resid 2.3e-01  A/B profile collinearity 0.0447/0.1809
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5176037911342469, 0.48239620886575296]
+[fdopt:modesplit_h350] channel m1 (3.05 GHz, drive m1): P_inc = 5.3858e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.3587708106610861, 0.6412291893389139]
+[fdopt:modesplit_h350] channel m2 (3.05 GHz, drive m2): P_inc = 5.9180e+01
+[spectrum:modesplit_h350] 3.0500 GHz m1: S 0.061 N 0.081 R 0.826 | m2: S 0.146 N 0.126 R 0.692 | 95.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 3.06 GHz: k = 1.8736e+07-1.76e+04j, 1.2697e+07+7.18e+03j  pencil resid 2.3e-01  A/B profile collinearity 0.0448/0.1801
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.513986350445018, 0.4860136495549821]
+[fdopt:modesplit_h350] channel m1 (3.06 GHz, drive m1): P_inc = 5.4802e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.35670637634972685, 0.6432936236502732]
+[fdopt:modesplit_h350] channel m2 (3.06 GHz, drive m2): P_inc = 5.9713e+01
+[spectrum:modesplit_h350] 3.0600 GHz m1: S 0.078 N 0.103 R 0.786 | m2: S 0.172 N 0.121 R 0.670 | 94.9 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 3.07 GHz: k = 1.8877e+07-1.58e+04j, 1.2873e+07+6.20e+03j  pencil resid 2.2e-01  A/B profile collinearity 0.0449/0.1797
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5108240620861264, 0.4891759379138734]
+[fdopt:modesplit_h350] channel m1 (3.07 GHz, drive m1): P_inc = 5.5558e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.3544884045556435, 0.6455115954443565]
+[fdopt:modesplit_h350] channel m2 (3.07 GHz, drive m2): P_inc = 6.0040e+01
+[spectrum:modesplit_h350] 3.0700 GHz m1: S 0.106 N 0.126 R 0.734 | m2: S 0.213 N 0.113 R 0.637 | 95.7 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 3.08 GHz: k = 1.9017e+07-1.37e+04j, 1.3048e+07+5.55e+03j  pencil resid 2.2e-01  A/B profile collinearity 0.0453/0.1795
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5080169793777488, 0.49198302062225113]
+[fdopt:modesplit_h350] channel m1 (3.08 GHz, drive m1): P_inc = 5.6135e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.3520660464361104, 0.6479339535638896]
+[fdopt:modesplit_h350] channel m2 (3.08 GHz, drive m2): P_inc = 6.0161e+01
+[spectrum:modesplit_h350] 3.0800 GHz m1: S 0.137 N 0.150 R 0.678 | m2: S 0.255 N 0.105 R 0.601 | 95.6 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 3.09 GHz: k = 1.9157e+07-1.16e+04j, 1.3223e+07+4.77e+03j  pencil resid 2.2e-01  A/B profile collinearity 0.0457/0.1796
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5054934506505282, 0.4945065493494719]
+[fdopt:modesplit_h350] channel m1 (3.09 GHz, drive m1): P_inc = 5.6540e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.3494439271473169, 0.650556072852683]
+[fdopt:modesplit_h350] channel m2 (3.09 GHz, drive m2): P_inc = 6.0089e+01
+[spectrum:modesplit_h350] 3.0900 GHz m1: S 0.174 N 0.173 R 0.616 | m2: S 0.303 N 0.097 R 0.561 | 96.0 s
+[fdopt:modesplit_h350] 520-nm lead modes @ 3.1 GHz: k = 1.9296e+07-9.69e+03j, 1.3396e+07+4.04e+03j  pencil resid 2.2e-01  A/B profile collinearity 0.0461/0.1799
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.5033500428990489, 0.496649957100951]
+[fdopt:modesplit_h350] channel m1 (3.1 GHz, drive m1): P_inc = 5.6811e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [0.34688257047385007, 0.6531174295261499]
+[fdopt:modesplit_h350] channel m2 (3.1 GHz, drive m2): P_inc = 5.9883e+01
+[spectrum:modesplit_h350] 3.1000 GHz m1: S 0.213 N 0.195 R 0.555 | m2: S 0.350 N 0.088 R 0.522 | 96.7 s

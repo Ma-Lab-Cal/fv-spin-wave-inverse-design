@@ -1,0 +1,20 @@
+[fdopt:demux_h350] mesh 1610x138 @ 10 nm, design 50x110 cells at x[810,860) y[14,124), in_y (52, 87), outs {'TOP': (89, 124), 'BOT': (14, 49)} {}, ports {'BOT': (slice(960, None, None), slice(0, 69, None)), 'TOP': (slice(960, None, None), slice(69, 139, None))}, x_in 790, x_out 960
+[fdopt:demux_h350] state + operators 0.2s; freqs [2600000000.0, 2800000000.0]
+[fdopt:demux_h350] channel f1 (2.6 GHz, drive even): P_inc = 2.9591e-03
+[fdopt:demux_h350] channel f2 (2.8 GHz, drive even): P_inc = 2.6065e-03
+[fdopt:demux_h350] fixed-geometry check (all-solid design): 6 DRC cells raw, 0 after legalisation (6 cells changed, 0 outside the band) | rule: 40 nm width + 20 nm min radius
+[fdopt:demux_h350] fixed-geometry check (all-void design): 6 DRC cells raw, 0 after legalisation (6 cells changed, 0 outside the band) | rule: 40 nm width + 20 nm min radius
+[demux_h350_f2_h1_tol1e-07] FDFD: {'T': {'BOT': 0.0333608668740738, 'TOP': 0.918440961371068}, 'R': 0.0012737890590739376, 'loss': 0.04692438269578425}  (P_inc 2.60651e-03, it 210, resid 8.2e-11)
+[td:ref_demux_h350_f2_h1_tol1e-07] 100/200 cycles, 249 s this session (2.49 s/cycle)
+[td:ref_demux_h350_f2_h1_tol1e-07] 200/200 cycles, 514 s this session (2.57 s/cycle)
+[demux_h350_f2_h1_tol1e-07] TD reference: P_inc 2.60648e-03 (FDFD 2.60651e-03, ratio 0.99999); field rel L2 vs FDFD 4.08e-03; last-block change 4.08e-03
+   [demux_h350_f2_h1_tol1e-07]    50 cyc: rel L2 vs FDFD 3.087e-01  block change 3.47e-01  T_BOT 0.0170 T_TOP 0.0579 R 0.8808
+   [demux_h350_f2_h1_tol1e-07]   100 cyc: rel L2 vs FDFD 9.006e-03  block change 1.29e-02  T_BOT 0.0335 T_TOP 0.9213 R -0.0016
+[td:dev_demux_h350_f2_h1_tol1e-07] 100/200 cycles, 251 s this session (2.51 s/cycle)
+   [demux_h350_f2_h1_tol1e-07]   150 cyc: rel L2 vs FDFD 6.400e-03  block change 3.42e-03  T_BOT 0.0332 T_TOP 0.9196 R 0.0003
+   [demux_h350_f2_h1_tol1e-07]   200 cyc: rel L2 vs FDFD 6.159e-03  block change 1.13e-03  T_BOT 0.0332 T_TOP 0.9184 R 0.0014
+[td:dev_demux_h350_f2_h1_tol1e-07] 200/200 cycles, 509 s this session (2.55 s/cycle)
+[demux_h350_f2_h1_tol1e-07] DONE: FDFD {'T': {'BOT': 0.0333608668740738, 'TOP': 0.918440961371068}, 'R': 0.0012737890590739376, 'loss': 0.04692438269578425}
+   window last20: rel L2 6.138e-03 ratio [1.0006335369938937, 0.004992565969228126]  TD-P {'T': {'BOT': 0.033275598488543875, 'TOP': 0.9184844561839933}, 'R': 0.001321766320405815, 'loss': 0.04691817900705697}  FD-P {'T': {'BOT': 0.03327511123613005, 'TOP': 0.9184710068761321}, 'R': 0.0013363899005095492, 'loss': 0.04691749198722828}
+   window last100: rel L2 6.130e-03 ratio [1.0006300950738671, 0.004997208042277152]  TD-P {'T': {'BOT': 0.03325720949452604, 'TOP': 0.9179770356131767}, 'R': 0.00184379905751475, 'loss': 0.046921955834782536}  FD-P {'T': {'BOT': 0.03325672251138105, 'TOP': 0.9179635937354417}, 'R': 0.0018584149935272354, 'loss': 0.04692126875965008}
+   extrapolated (lambda 0.7108, e-fold 29 cyc): rel L2 6.124e-03  TD-P {'T': {'BOT': 0.03326529186420021, 'TOP': 0.9183017749929705}, 'R': 0.0015127812218237446, 'loss': 0.046920151921005515}

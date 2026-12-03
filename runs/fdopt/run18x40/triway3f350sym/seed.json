@@ -1,0 +1,15 @@
+{
+ "mode": "smoothcross",
+ "inset_nm": 8.0,
+ "in_y": [
+  395,
+  430
+ ],
+ "out_y": {
+  "E": [
+   395,
+   430
+  ]
+ },
+ "n_solid_rbf": 228
+}

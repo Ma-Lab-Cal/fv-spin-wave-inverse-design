@@ -1,0 +1,20 @@
+[fdopt:lpf_h350sym] mesh 909x97 @ 10 nm, design 99x69 cells at x[360,459) y[14,83), in_y (31, 66), outs {'out': (31, 66)} {}, ports {'out': (slice(559, None, None), slice(0, 98, None))}, x_in 340, x_out 559
+[fdopt:lpf_h350sym] state + operators 1.0s; freqs [2600000000.0, 2800000000.0]
+[fdopt:lpf_h350sym] channel 2.6 (2.6 GHz, drive even): P_inc = 2.9803e-03
+[fdopt:lpf_h350sym] channel 2.8 (2.8 GHz, drive even): P_inc = 2.6324e-03
+[fdopt:lpf_h350sym] fixed-geometry check (all-solid design): 4 DRC cells raw, 0 after legalisation (4 cells changed, 0 outside the band) | rule: 40 nm width + 20 nm min radius
+[fdopt:lpf_h350sym] fixed-geometry check (all-void design): 4 DRC cells raw, 0 after legalisation (4 cells changed, 0 outside the band) | rule: 40 nm width + 20 nm min radius
+[lpf_h350sym_2.6_h1_tol1e-07] FDFD: {'T': {'out': 0.950794662185639}, 'R': -0.0004805659829925091, 'loss': 0.04968590379735349}  (P_inc 2.98027e-03, it 99, resid 7.6e-11)
+[td:ref_lpf_h350sym_2.6_h1_tol1e-07] 100/200 cycles, 254 s this session (2.54 s/cycle)
+[td:ref_lpf_h350sym_2.6_h1_tol1e-07] 200/200 cycles, 520 s this session (2.60 s/cycle)
+[lpf_h350sym_2.6_h1_tol1e-07] TD reference: P_inc 2.97972e-03 (FDFD 2.98027e-03, ratio 0.99981); field rel L2 vs FDFD 4.44e-03; last-block change 4.89e-03
+   [lpf_h350sym_2.6_h1_tol1e-07]    50 cyc: rel L2 vs FDFD 1.213e-01  block change 2.92e-01  T_out 0.3668 R 0.5818
+   [lpf_h350sym_2.6_h1_tol1e-07]   100 cyc: rel L2 vs FDFD 7.689e-03  block change 5.88e-03  T_out 0.9499 R 0.0005
+[td:dev_lpf_h350sym_2.6_h1_tol1e-07] 100/200 cycles, 254 s this session (2.54 s/cycle)
+   [lpf_h350sym_2.6_h1_tol1e-07]   150 cyc: rel L2 vs FDFD 6.625e-03  block change 3.13e-03  T_out 0.9507 R -0.0004
+   [lpf_h350sym_2.6_h1_tol1e-07]   200 cyc: rel L2 vs FDFD 6.397e-03  block change 1.84e-03  T_out 0.9509 R -0.0006
+[td:dev_lpf_h350sym_2.6_h1_tol1e-07] 200/200 cycles, 518 s this session (2.59 s/cycle)
+[lpf_h350sym_2.6_h1_tol1e-07] DONE: FDFD {'T': {'out': 0.950794662185639}, 'R': -0.0004805659829925091, 'loss': 0.04968590379735349}
+   window last20: rel L2 6.346e-03 ratio [1.0000687226354916, 0.00493960918435836]  TD-P {'T': {'out': 0.9510374114017509}, 'R': -0.0007152132985637216, 'loss': 0.04967780189681281}  FD-P {'T': {'out': 0.950861067167203}, 'R': -0.0005296576556690358, 'loss': 0.04966859048846606}
+   window last100: rel L2 6.307e-03 ratio [1.0000959549382942, 0.004960470777729116]  TD-P {'T': {'out': 0.9510442313347768}, 'R': -0.0007180249039382414, 'loss': 0.04967379356916146}  FD-P {'T': {'out': 0.9508678858356563}, 'R': -0.000532468739707026, 'loss': 0.049664582904050736}
+   extrapolated (lambda 0.8805, e-fold 79 cyc): rel L2 6.291e-03  TD-P {'T': {'out': 0.9509312858485526}, 'R': -0.0006027623097113466, 'loss': 0.04967147646115877}

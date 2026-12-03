@@ -1,0 +1,227 @@
+[spectrum:demux_h350] 113 frequencies 2.3..3.1 GHz, drives ['even'], 0 already done
+[fdopt:demux_h350] channel even (2.3 GHz, drive even): P_inc = 4.1330e-03
+[spectrum:demux_h350] 2.3000 GHz even: BOT 0.160 TOP 0.528 R 0.281 | 27.0 s
+[fdopt:demux_h350] channel even (2.31 GHz, drive even): P_inc = 3.8031e-03
+[spectrum:demux_h350] 2.3100 GHz even: BOT 0.136 TOP 0.539 R 0.297 | 25.2 s
+[fdopt:demux_h350] channel even (2.32 GHz, drive even): P_inc = 3.4685e-03
+[spectrum:demux_h350] 2.3200 GHz even: BOT 0.128 TOP 0.617 R 0.224 | 26.0 s
+[fdopt:demux_h350] channel even (2.33 GHz, drive even): P_inc = 3.3429e-03
+[spectrum:demux_h350] 2.3300 GHz even: BOT 0.115 TOP 0.684 R 0.168 | 25.3 s
+[fdopt:demux_h350] channel even (2.34 GHz, drive even): P_inc = 3.3464e-03
+[spectrum:demux_h350] 2.3400 GHz even: BOT 0.099 TOP 0.746 R 0.121 | 25.5 s
+[fdopt:demux_h350] channel even (2.35 GHz, drive even): P_inc = 3.3408e-03
+[spectrum:demux_h350] 2.3500 GHz even: BOT 0.083 TOP 0.811 R 0.071 | 18.8 s
+[fdopt:demux_h350] channel even (2.36 GHz, drive even): P_inc = 3.2932e-03
+[spectrum:demux_h350] 2.3600 GHz even: BOT 0.064 TOP 0.846 R 0.055 | 18.9 s
+[fdopt:demux_h350] channel even (2.37 GHz, drive even): P_inc = 3.2394e-03
+[spectrum:demux_h350] 2.3700 GHz even: BOT 0.045 TOP 0.847 R 0.072 | 19.2 s
+[fdopt:demux_h350] channel even (2.38 GHz, drive even): P_inc = 3.2044e-03
+[spectrum:demux_h350] 2.3800 GHz even: BOT 0.030 TOP 0.811 R 0.124 | 19.4 s
+[fdopt:demux_h350] channel even (2.39 GHz, drive even): P_inc = 3.1851e-03
+[spectrum:demux_h350] 2.3900 GHz even: BOT 0.019 TOP 0.742 R 0.206 | 19.7 s
+[fdopt:demux_h350] channel even (2.4 GHz, drive even): P_inc = 3.1689e-03
+[spectrum:demux_h350] 2.4000 GHz even: BOT 0.014 TOP 0.656 R 0.299 | 19.9 s
+[fdopt:demux_h350] channel even (2.41 GHz, drive even): P_inc = 3.1513e-03
+[spectrum:demux_h350] 2.4100 GHz even: BOT 0.015 TOP 0.565 R 0.391 | 20.0 s
+[fdopt:demux_h350] channel even (2.42 GHz, drive even): P_inc = 3.1346e-03
+[spectrum:demux_h350] 2.4200 GHz even: BOT 0.019 TOP 0.480 R 0.473 | 20.5 s
+[fdopt:demux_h350] channel even (2.43 GHz, drive even): P_inc = 3.1210e-03
+[spectrum:demux_h350] 2.4300 GHz even: BOT 0.026 TOP 0.408 R 0.540 | 20.6 s
+[fdopt:demux_h350] channel even (2.44 GHz, drive even): P_inc = 3.1100e-03
+[spectrum:demux_h350] 2.4400 GHz even: BOT 0.035 TOP 0.347 R 0.593 | 21.0 s
+[fdopt:demux_h350] channel even (2.45 GHz, drive even): P_inc = 3.1004e-03
+[spectrum:demux_h350] 2.4500 GHz even: BOT 0.046 TOP 0.297 R 0.633 | 20.8 s
+[fdopt:demux_h350] channel even (2.46 GHz, drive even): P_inc = 3.0915e-03
+[spectrum:demux_h350] 2.4600 GHz even: BOT 0.059 TOP 0.255 R 0.662 | 21.1 s
+[fdopt:demux_h350] channel even (2.47 GHz, drive even): P_inc = 3.0832e-03
+[spectrum:demux_h350] 2.4700 GHz even: BOT 0.073 TOP 0.222 R 0.682 | 21.3 s
+[fdopt:demux_h350] channel even (2.48 GHz, drive even): P_inc = 3.0757e-03
+[spectrum:demux_h350] 2.4800 GHz even: BOT 0.090 TOP 0.195 R 0.692 | 21.3 s
+[fdopt:demux_h350] channel even (2.49 GHz, drive even): P_inc = 3.0684e-03
+[spectrum:demux_h350] 2.4900 GHz even: BOT 0.110 TOP 0.172 R 0.695 | 21.4 s
+[fdopt:demux_h350] channel even (2.5 GHz, drive even): P_inc = 3.0612e-03
+[spectrum:demux_h350] 2.5000 GHz even: BOT 0.134 TOP 0.153 R 0.690 | 21.7 s
+[fdopt:demux_h350] channel even (2.51 GHz, drive even): P_inc = 3.0538e-03
+[spectrum:demux_h350] 2.5100 GHz even: BOT 0.164 TOP 0.137 R 0.676 | 22.0 s
+[fdopt:demux_h350] channel even (2.52 GHz, drive even): P_inc = 3.0460e-03
+[spectrum:demux_h350] 2.5200 GHz even: BOT 0.202 TOP 0.122 R 0.652 | 22.9 s
+[fdopt:demux_h350] channel even (2.53 GHz, drive even): P_inc = 3.0378e-03
+[spectrum:demux_h350] 2.5300 GHz even: BOT 0.250 TOP 0.108 R 0.616 | 21.9 s
+[fdopt:demux_h350] channel even (2.54 GHz, drive even): P_inc = 3.0289e-03
+[spectrum:demux_h350] 2.5400 GHz even: BOT 0.313 TOP 0.096 R 0.565 | 22.2 s
+[fdopt:demux_h350] channel even (2.55 GHz, drive even): P_inc = 3.0192e-03
+[spectrum:demux_h350] 2.5500 GHz even: BOT 0.395 TOP 0.082 R 0.493 | 22.2 s
+[fdopt:demux_h350] channel even (2.56 GHz, drive even): P_inc = 3.0088e-03
+[spectrum:demux_h350] 2.5600 GHz even: BOT 0.500 TOP 0.069 R 0.398 | 22.2 s
+[fdopt:demux_h350] channel even (2.57 GHz, drive even): P_inc = 2.9976e-03
+[spectrum:demux_h350] 2.5700 GHz even: BOT 0.628 TOP 0.054 R 0.280 | 22.6 s
+[fdopt:demux_h350] channel even (2.58 GHz, drive even): P_inc = 2.9855e-03
+[spectrum:demux_h350] 2.5800 GHz even: BOT 0.767 TOP 0.040 R 0.151 | 22.7 s
+[fdopt:demux_h350] channel even (2.582 GHz, drive even): P_inc = 2.9830e-03
+[spectrum:demux_h350] 2.5820 GHz even: BOT 0.793 TOP 0.038 R 0.126 | 22.5 s
+[fdopt:demux_h350] channel even (2.584 GHz, drive even): P_inc = 2.9805e-03
+[spectrum:demux_h350] 2.5840 GHz even: BOT 0.818 TOP 0.036 R 0.102 | 22.5 s
+[fdopt:demux_h350] channel even (2.586 GHz, drive even): P_inc = 2.9779e-03
+[spectrum:demux_h350] 2.5860 GHz even: BOT 0.841 TOP 0.034 R 0.080 | 22.5 s
+[fdopt:demux_h350] channel even (2.588 GHz, drive even): P_inc = 2.9753e-03
+[spectrum:demux_h350] 2.5880 GHz even: BOT 0.862 TOP 0.032 R 0.060 | 22.6 s
+[fdopt:demux_h350] channel even (2.59 GHz, drive even): P_inc = 2.9727e-03
+[spectrum:demux_h350] 2.5900 GHz even: BOT 0.881 TOP 0.030 R 0.042 | 22.7 s
+[fdopt:demux_h350] channel even (2.592 GHz, drive even): P_inc = 2.9701e-03
+[spectrum:demux_h350] 2.5920 GHz even: BOT 0.896 TOP 0.029 R 0.027 | 22.8 s
+[fdopt:demux_h350] channel even (2.594 GHz, drive even): P_inc = 2.9674e-03
+[spectrum:demux_h350] 2.5940 GHz even: BOT 0.909 TOP 0.029 R 0.014 | 23.0 s
+[fdopt:demux_h350] channel even (2.596 GHz, drive even): P_inc = 2.9647e-03
+[spectrum:demux_h350] 2.5960 GHz even: BOT 0.917 TOP 0.029 R 0.006 | 22.8 s
+[fdopt:demux_h350] channel even (2.598 GHz, drive even): P_inc = 2.9619e-03
+[spectrum:demux_h350] 2.5980 GHz even: BOT 0.922 TOP 0.029 R 0.001 | 22.9 s
+[fdopt:demux_h350] channel even (2.6 GHz, drive even): P_inc = 2.9591e-03
+[spectrum:demux_h350] 2.6000 GHz even: BOT 0.922 TOP 0.029 R -0.001 | 22.8 s
+[fdopt:demux_h350] channel even (2.602 GHz, drive even): P_inc = 2.9563e-03
+[spectrum:demux_h350] 2.6020 GHz even: BOT 0.919 TOP 0.031 R 0.002 | 22.8 s
+[fdopt:demux_h350] channel even (2.604 GHz, drive even): P_inc = 2.9535e-03
+[spectrum:demux_h350] 2.6040 GHz even: BOT 0.911 TOP 0.032 R 0.007 | 22.9 s
+[fdopt:demux_h350] channel even (2.606 GHz, drive even): P_inc = 2.9507e-03
+[spectrum:demux_h350] 2.6060 GHz even: BOT 0.900 TOP 0.034 R 0.017 | 22.8 s
+[fdopt:demux_h350] channel even (2.608 GHz, drive even): P_inc = 2.9478e-03
+[spectrum:demux_h350] 2.6080 GHz even: BOT 0.886 TOP 0.036 R 0.029 | 24.7 s
+[fdopt:demux_h350] channel even (2.61 GHz, drive even): P_inc = 2.9449e-03
+[spectrum:demux_h350] 2.6100 GHz even: BOT 0.868 TOP 0.039 R 0.045 | 22.9 s
+[fdopt:demux_h350] channel even (2.612 GHz, drive even): P_inc = 2.9420e-03
+[spectrum:demux_h350] 2.6120 GHz even: BOT 0.848 TOP 0.042 R 0.063 | 22.9 s
+[fdopt:demux_h350] channel even (2.614 GHz, drive even): P_inc = 2.9390e-03
+[spectrum:demux_h350] 2.6140 GHz even: BOT 0.825 TOP 0.045 R 0.083 | 23.0 s
+[fdopt:demux_h350] channel even (2.616 GHz, drive even): P_inc = 2.9361e-03
+[spectrum:demux_h350] 2.6160 GHz even: BOT 0.801 TOP 0.049 R 0.105 | 23.0 s
+[fdopt:demux_h350] channel even (2.618 GHz, drive even): P_inc = 2.9331e-03
+[spectrum:demux_h350] 2.6180 GHz even: BOT 0.775 TOP 0.052 R 0.128 | 23.3 s
+[fdopt:demux_h350] channel even (2.62 GHz, drive even): P_inc = 2.9301e-03
+[spectrum:demux_h350] 2.6200 GHz even: BOT 0.748 TOP 0.056 R 0.152 | 23.2 s
+[fdopt:demux_h350] channel even (2.63 GHz, drive even): P_inc = 2.9147e-03
+[spectrum:demux_h350] 2.6300 GHz even: BOT 0.608 TOP 0.076 R 0.277 | 23.4 s
+[fdopt:demux_h350] channel even (2.64 GHz, drive even): P_inc = 2.8988e-03
+[spectrum:demux_h350] 2.6400 GHz even: BOT 0.482 TOP 0.095 R 0.387 | 23.7 s
+[fdopt:demux_h350] channel even (2.65 GHz, drive even): P_inc = 2.8825e-03
+[spectrum:demux_h350] 2.6500 GHz even: BOT 0.380 TOP 0.115 R 0.474 | 23.5 s
+[fdopt:demux_h350] channel even (2.66 GHz, drive even): P_inc = 2.8659e-03
+[spectrum:demux_h350] 2.6600 GHz even: BOT 0.301 TOP 0.134 R 0.536 | 24.0 s
+[fdopt:demux_h350] channel even (2.67 GHz, drive even): P_inc = 2.8489e-03
+[spectrum:demux_h350] 2.6700 GHz even: BOT 0.241 TOP 0.154 R 0.578 | 23.8 s
+[fdopt:demux_h350] channel even (2.68 GHz, drive even): P_inc = 2.8316e-03
+[spectrum:demux_h350] 2.6800 GHz even: BOT 0.195 TOP 0.177 R 0.602 | 24.4 s
+[fdopt:demux_h350] channel even (2.69 GHz, drive even): P_inc = 2.8141e-03
+[spectrum:demux_h350] 2.6900 GHz even: BOT 0.159 TOP 0.203 R 0.613 | 24.4 s
+[fdopt:demux_h350] channel even (2.7 GHz, drive even): P_inc = 2.7962e-03
+[spectrum:demux_h350] 2.7000 GHz even: BOT 0.131 TOP 0.234 R 0.611 | 24.5 s
+[fdopt:demux_h350] channel even (2.71 GHz, drive even): P_inc = 2.7781e-03
+[spectrum:demux_h350] 2.7100 GHz even: BOT 0.108 TOP 0.271 R 0.596 | 24.1 s
+[fdopt:demux_h350] channel even (2.72 GHz, drive even): P_inc = 2.7598e-03
+[spectrum:demux_h350] 2.7200 GHz even: BOT 0.089 TOP 0.317 R 0.568 | 24.5 s
+[fdopt:demux_h350] channel even (2.73 GHz, drive even): P_inc = 2.7412e-03
+[spectrum:demux_h350] 2.7300 GHz even: BOT 0.073 TOP 0.373 R 0.526 | 24.5 s
+[fdopt:demux_h350] channel even (2.74 GHz, drive even): P_inc = 2.7224e-03
+[spectrum:demux_h350] 2.7400 GHz even: BOT 0.060 TOP 0.442 R 0.468 | 24.4 s
+[fdopt:demux_h350] channel even (2.75 GHz, drive even): P_inc = 2.7034e-03
+[spectrum:demux_h350] 2.7500 GHz even: BOT 0.049 TOP 0.525 R 0.394 | 24.9 s
+[fdopt:demux_h350] channel even (2.76 GHz, drive even): P_inc = 2.6842e-03
+[spectrum:demux_h350] 2.7600 GHz even: BOT 0.040 TOP 0.620 R 0.305 | 25.3 s
+[fdopt:demux_h350] channel even (2.77 GHz, drive even): P_inc = 2.6649e-03
+[spectrum:demux_h350] 2.7700 GHz even: BOT 0.033 TOP 0.723 R 0.205 | 24.9 s
+[fdopt:demux_h350] channel even (2.78 GHz, drive even): P_inc = 2.6455e-03
+[spectrum:demux_h350] 2.7800 GHz even: BOT 0.030 TOP 0.819 R 0.109 | 25.6 s
+[fdopt:demux_h350] channel even (2.782 GHz, drive even): P_inc = 2.6416e-03
+[spectrum:demux_h350] 2.7820 GHz even: BOT 0.029 TOP 0.836 R 0.091 | 24.7 s
+[fdopt:demux_h350] channel even (2.784 GHz, drive even): P_inc = 2.6377e-03
+[spectrum:demux_h350] 2.7840 GHz even: BOT 0.029 TOP 0.851 R 0.075 | 24.7 s
+[fdopt:demux_h350] channel even (2.786 GHz, drive even): P_inc = 2.6338e-03
+[spectrum:demux_h350] 2.7860 GHz even: BOT 0.029 TOP 0.866 R 0.060 | 25.0 s
+[fdopt:demux_h350] channel even (2.788 GHz, drive even): P_inc = 2.6299e-03
+[spectrum:demux_h350] 2.7880 GHz even: BOT 0.029 TOP 0.879 R 0.047 | 24.8 s
+[fdopt:demux_h350] channel even (2.79 GHz, drive even): P_inc = 2.6260e-03
+[spectrum:demux_h350] 2.7900 GHz even: BOT 0.030 TOP 0.890 R 0.035 | 24.8 s
+[fdopt:demux_h350] channel even (2.792 GHz, drive even): P_inc = 2.6221e-03
+[spectrum:demux_h350] 2.7920 GHz even: BOT 0.030 TOP 0.899 R 0.024 | 24.8 s
+[fdopt:demux_h350] channel even (2.794 GHz, drive even): P_inc = 2.6182e-03
+[spectrum:demux_h350] 2.7940 GHz even: BOT 0.031 TOP 0.907 R 0.016 | 25.0 s
+[fdopt:demux_h350] channel even (2.796 GHz, drive even): P_inc = 2.6143e-03
+[spectrum:demux_h350] 2.7960 GHz even: BOT 0.032 TOP 0.913 R 0.009 | 24.8 s
+[fdopt:demux_h350] channel even (2.798 GHz, drive even): P_inc = 2.6104e-03
+[spectrum:demux_h350] 2.7980 GHz even: BOT 0.032 TOP 0.917 R 0.004 | 24.9 s
+[fdopt:demux_h350] channel even (2.8 GHz, drive even): P_inc = 2.6065e-03
+[spectrum:demux_h350] 2.8000 GHz even: BOT 0.033 TOP 0.918 R 0.001 | 24.9 s
+[fdopt:demux_h350] channel even (2.802 GHz, drive even): P_inc = 2.6026e-03
+[spectrum:demux_h350] 2.8020 GHz even: BOT 0.034 TOP 0.918 R 0.000 | 25.2 s
+[fdopt:demux_h350] channel even (2.804 GHz, drive even): P_inc = 2.5987e-03
+[spectrum:demux_h350] 2.8040 GHz even: BOT 0.036 TOP 0.916 R 0.001 | 25.0 s
+[fdopt:demux_h350] channel even (2.806 GHz, drive even): P_inc = 2.5948e-03
+[spectrum:demux_h350] 2.8060 GHz even: BOT 0.037 TOP 0.912 R 0.004 | 24.6 s
+[fdopt:demux_h350] channel even (2.808 GHz, drive even): P_inc = 2.5909e-03
+[spectrum:demux_h350] 2.8080 GHz even: BOT 0.038 TOP 0.906 R 0.009 | 24.9 s
+[fdopt:demux_h350] channel even (2.81 GHz, drive even): P_inc = 2.5870e-03
+[spectrum:demux_h350] 2.8100 GHz even: BOT 0.039 TOP 0.898 R 0.016 | 24.8 s
+[fdopt:demux_h350] channel even (2.812 GHz, drive even): P_inc = 2.5831e-03
+[spectrum:demux_h350] 2.8120 GHz even: BOT 0.041 TOP 0.889 R 0.024 | 24.7 s
+[fdopt:demux_h350] channel even (2.814 GHz, drive even): P_inc = 2.5792e-03
+[spectrum:demux_h350] 2.8140 GHz even: BOT 0.042 TOP 0.879 R 0.034 | 24.7 s
+[fdopt:demux_h350] channel even (2.816 GHz, drive even): P_inc = 2.5753e-03
+[spectrum:demux_h350] 2.8160 GHz even: BOT 0.043 TOP 0.867 R 0.045 | 24.9 s
+[fdopt:demux_h350] channel even (2.818 GHz, drive even): P_inc = 2.5714e-03
+[spectrum:demux_h350] 2.8180 GHz even: BOT 0.045 TOP 0.853 R 0.057 | 24.9 s
+[fdopt:demux_h350] channel even (2.82 GHz, drive even): P_inc = 2.5675e-03
+[spectrum:demux_h350] 2.8200 GHz even: BOT 0.046 TOP 0.839 R 0.070 | 24.8 s
+[fdopt:demux_h350] channel even (2.83 GHz, drive even): P_inc = 2.5482e-03
+[spectrum:demux_h350] 2.8300 GHz even: BOT 0.053 TOP 0.758 R 0.147 | 25.2 s
+[fdopt:demux_h350] channel even (2.84 GHz, drive even): P_inc = 2.5289e-03
+[spectrum:demux_h350] 2.8400 GHz even: BOT 0.058 TOP 0.673 R 0.231 | 25.4 s
+[fdopt:demux_h350] channel even (2.85 GHz, drive even): P_inc = 2.5097e-03
+[spectrum:demux_h350] 2.8500 GHz even: BOT 0.063 TOP 0.593 R 0.309 | 25.3 s
+[fdopt:demux_h350] channel even (2.86 GHz, drive even): P_inc = 2.4907e-03
+[spectrum:demux_h350] 2.8600 GHz even: BOT 0.067 TOP 0.523 R 0.378 | 25.5 s
+[fdopt:demux_h350] channel even (2.87 GHz, drive even): P_inc = 2.4718e-03
+[spectrum:demux_h350] 2.8700 GHz even: BOT 0.070 TOP 0.466 R 0.434 | 25.4 s
+[fdopt:demux_h350] channel even (2.88 GHz, drive even): P_inc = 2.4531e-03
+[spectrum:demux_h350] 2.8800 GHz even: BOT 0.072 TOP 0.419 R 0.479 | 25.9 s
+[fdopt:demux_h350] channel even (2.89 GHz, drive even): P_inc = 2.4345e-03
+[spectrum:demux_h350] 2.8900 GHz even: BOT 0.074 TOP 0.383 R 0.514 | 25.7 s
+[fdopt:demux_h350] channel even (2.9 GHz, drive even): P_inc = 2.4160e-03
+[spectrum:demux_h350] 2.9000 GHz even: BOT 0.076 TOP 0.357 R 0.539 | 25.7 s
+[fdopt:demux_h350] channel even (2.91 GHz, drive even): P_inc = 2.3977e-03
+[spectrum:demux_h350] 2.9100 GHz even: BOT 0.077 TOP 0.340 R 0.554 | 26.2 s
+[fdopt:demux_h350] channel even (2.92 GHz, drive even): P_inc = 2.3796e-03
+[spectrum:demux_h350] 2.9200 GHz even: BOT 0.077 TOP 0.334 R 0.558 | 25.9 s
+[fdopt:demux_h350] channel even (2.93 GHz, drive even): P_inc = 2.3616e-03
+[spectrum:demux_h350] 2.9300 GHz even: BOT 0.074 TOP 0.344 R 0.547 | 26.1 s
+[fdopt:demux_h350] channel even (2.94 GHz, drive even): P_inc = 2.3437e-03
+[spectrum:demux_h350] 2.9400 GHz even: BOT 0.071 TOP 0.380 R 0.506 | 26.0 s
+[fdopt:demux_h350] channel even (2.95 GHz, drive even): P_inc = 2.3260e-03
+[spectrum:demux_h350] 2.9500 GHz even: BOT 0.085 TOP 0.461 R 0.391 | 26.1 s
+[fdopt:demux_h350] channel even (2.96 GHz, drive even): P_inc = 2.3084e-03
+[spectrum:demux_h350] 2.9600 GHz even: BOT 0.254 TOP 0.472 R 0.181 | 26.6 s
+[fdopt:demux_h350] channel even (2.97 GHz, drive even): P_inc = 2.2909e-03
+[spectrum:demux_h350] 2.9700 GHz even: BOT 0.486 TOP 0.183 R 0.261 | 26.7 s
+[fdopt:demux_h350] channel even (2.98 GHz, drive even): P_inc = 2.2736e-03
+[spectrum:demux_h350] 2.9800 GHz even: BOT 0.528 TOP 0.054 R 0.369 | 26.5 s
+[fdopt:demux_h350] channel even (2.99 GHz, drive even): P_inc = 2.2564e-03
+[spectrum:demux_h350] 2.9900 GHz even: BOT 0.575 TOP 0.027 R 0.353 | 26.8 s
+[fdopt:demux_h350] channel even (3 GHz, drive even): P_inc = 2.2394e-03
+[spectrum:demux_h350] 3.0000 GHz even: BOT 0.647 TOP 0.061 R 0.238 | 27.2 s
+[fdopt:demux_h350] channel even (3.01 GHz, drive even): P_inc = 2.2226e-03
+[spectrum:demux_h350] 3.0100 GHz even: BOT 0.668 TOP 0.162 R 0.106 | 27.5 s
+[fdopt:demux_h350] channel even (3.02 GHz, drive even): P_inc = 2.2059e-03
+[spectrum:demux_h350] 3.0200 GHz even: BOT 0.509 TOP 0.367 R 0.056 | 28.0 s
+[fdopt:demux_h350] channel even (3.03 GHz, drive even): P_inc = 2.1894e-03
+[spectrum:demux_h350] 3.0300 GHz even: BOT 0.205 TOP 0.586 R 0.146 | 27.9 s
+[fdopt:demux_h350] channel even (3.04 GHz, drive even): P_inc = 2.1731e-03
+[spectrum:demux_h350] 3.0400 GHz even: BOT 0.027 TOP 0.647 R 0.274 | 28.4 s
+[fdopt:demux_h350] channel even (3.05 GHz, drive even): P_inc = 2.1570e-03
+[spectrum:demux_h350] 3.0500 GHz even: BOT 0.294 TOP 0.397 R 0.266 | 29.0 s
+[fdopt:demux_h350] channel even (3.06 GHz, drive even): P_inc = 2.1423e-03
+[spectrum:demux_h350] 3.0600 GHz even: BOT 0.280 TOP 0.387 R 0.294 | 29.2 s
+[fdopt:demux_h350] channel even (3.07 GHz, drive even): P_inc = 2.1285e-03
+[spectrum:demux_h350] 3.0700 GHz even: BOT 0.229 TOP 0.445 R 0.287 | 29.3 s
+[fdopt:demux_h350] channel even (3.08 GHz, drive even): P_inc = 2.1141e-03
+[spectrum:demux_h350] 3.0800 GHz even: BOT 0.210 TOP 0.482 R 0.269 | 29.4 s
+[fdopt:demux_h350] channel even (3.09 GHz, drive even): P_inc = 2.1005e-03
+[spectrum:demux_h350] 3.0900 GHz even: BOT 0.205 TOP 0.506 R 0.251 | 29.4 s
+[fdopt:demux_h350] channel even (3.1 GHz, drive even): P_inc = 2.0866e-03
+[spectrum:demux_h350] 3.1000 GHz even: BOT 0.191 TOP 0.537 R 0.234 | 29.9 s

@@ -1,0 +1,20 @@
+[fdopt:lpf_h350sym] mesh 909x97 @ 10 nm, design 99x69 cells at x[360,459) y[14,83), in_y (31, 66), outs {'out': (31, 66)} {}, ports {'out': (slice(559, None, None), slice(0, 98, None))}, x_in 340, x_out 559
+[fdopt:lpf_h350sym] state + operators 0.2s; freqs [2600000000.0, 2800000000.0]
+[fdopt:lpf_h350sym] channel 2.6 (2.6 GHz, drive even): P_inc = 2.9803e-03
+[fdopt:lpf_h350sym] channel 2.8 (2.8 GHz, drive even): P_inc = 2.6324e-03
+[fdopt:lpf_h350sym] fixed-geometry check (all-solid design): 4 DRC cells raw, 0 after legalisation (4 cells changed, 0 outside the band) | rule: 40 nm width + 20 nm min radius
+[fdopt:lpf_h350sym] fixed-geometry check (all-void design): 4 DRC cells raw, 0 after legalisation (4 cells changed, 0 outside the band) | rule: 40 nm width + 20 nm min radius
+[lpf_h350sym_2.8_h1_tol1e-07] FDFD: {'T': {'out': 0.029864497380507792}, 'R': 0.9522914936633078, 'loss': 0.017844008956184373}  (P_inc 2.63241e-03, it 112, resid 6.2e-11)
+[td:ref_lpf_h350sym_2.8_h1_tol1e-07] 100/200 cycles, 238 s this session (2.38 s/cycle)
+[td:ref_lpf_h350sym_2.8_h1_tol1e-07] 200/200 cycles, 485 s this session (2.43 s/cycle)
+[lpf_h350sym_2.8_h1_tol1e-07] TD reference: P_inc 2.63240e-03 (FDFD 2.63241e-03, ratio 1.00000); field rel L2 vs FDFD 3.61e-03; last-block change 3.61e-03
+   [lpf_h350sym_2.8_h1_tol1e-07]    50 cyc: rel L2 vs FDFD 3.138e-02  block change 1.55e-01  T_out 0.0457 R 0.9364
+   [lpf_h350sym_2.8_h1_tol1e-07]   100 cyc: rel L2 vs FDFD 7.634e-03  block change 2.31e-03  T_out 0.0300 R 0.9522
+[td:dev_lpf_h350sym_2.8_h1_tol1e-07] 100/200 cycles, 236 s this session (2.36 s/cycle)
+   [lpf_h350sym_2.8_h1_tol1e-07]   150 cyc: rel L2 vs FDFD 7.534e-03  block change 9.55e-04  T_out 0.0299 R 0.9523
+   [lpf_h350sym_2.8_h1_tol1e-07]   200 cyc: rel L2 vs FDFD 7.503e-03  block change 4.47e-04  T_out 0.0299 R 0.9523
+[td:dev_lpf_h350sym_2.8_h1_tol1e-07] 200/200 cycles, 481 s this session (2.40 s/cycle)
+[lpf_h350sym_2.8_h1_tol1e-07] extrapolation skipped: lambda 0.284 spread 0.072 (not a single slow mode)
+[lpf_h350sym_2.8_h1_tol1e-07] DONE: FDFD {'T': {'out': 0.029864497380507792}, 'R': 0.9522914936633078, 'loss': 0.017844008956184373}
+   window last20: rel L2 7.501e-03 ratio [0.9982014044634203, 0.0049207659294667775]  TD-P {'T': {'out': 0.029865103557366435}, 'R': 0.9522911640880559, 'loss': 0.01784373235457761}  FD-P {'T': {'out': 0.02986495784084604}, 'R': 0.9522913968669428, 'loss': 0.017843645292211174}
+   window last100: rel L2 7.495e-03 ratio [0.9981947181427817, 0.004908183823918892]  TD-P {'T': {'out': 0.029864489689714117}, 'R': 0.9522912725268771, 'loss': 0.01784423778340886}  FD-P {'T': {'out': 0.029864343976188878}, 'R': 0.9522915053052348, 'loss': 0.017844150718576358}

@@ -1,0 +1,23 @@
+[fdopt:modesplit_h350] mesh 1270x240 @ 10 nm, design 60x200 cells at x[460,520) y[20,220), in_y (94, 146), outs {'N': (153, 188), 'S': (53, 88)} {}, ports {'S': (slice(570, None, None), slice(0, 120, None)), 'N': (slice(570, None, None), slice(120, 241, None))}, x_in 440, x_out 570
+[fdopt:modesplit_h350] state + operators 1.2s; freqs [2600000000.0]
+[fdopt:modesplit_h350] 520-nm lead modes @ 2.6 GHz: k = 1.3885e+07-4.20e+03j, 6.8598e+06-1.63e+04j  pencil resid 1.7e-03  A/B profile collinearity 0.9999/0.9998
+[fdopt:modesplit_h350] drive m1: launched mode power fractions [0.9999954764669692, 4.523533030929794e-06]
+[fdopt:modesplit_h350] channel m1 (2.6 GHz, drive m1): P_inc = 1.2019e+00
+[fdopt:modesplit_h350] drive m2: launched mode power fractions [4.6632908943248316e-07, 0.9999995336709105]
+[fdopt:modesplit_h350] channel m2 (2.6 GHz, drive m2): P_inc = 7.9940e-01
+[fdopt:modesplit_h350] fixed-geometry check (all-solid design): 6 DRC cells raw, 0 after legalisation (6 cells changed, 0 outside the band) | rule: 40 nm width + 20 nm min radius
+[fdopt:modesplit_h350] fixed-geometry check (all-void design): 6 DRC cells raw, 0 after legalisation (6 cells changed, 0 outside the band) | rule: 40 nm width + 20 nm min radius
+[modesplit_h350_m1_h0.05_tol1e-07] FDFD: {'T': {'S': 0.0002667589559458318, 'N': 0.9678807066614217}, 'R': 0.004361429766382763, 'loss': 0.027491104616249706}  (P_inc 1.20190e+00, it 213, resid 7.6e-11)
+[td:ref_modesplit_h350_m1_h0.05_tol1e-07] 100/200 cycles, 316 s this session (3.16 s/cycle)
+[td:ref_modesplit_h350_m1_h0.05_tol1e-07] 200/200 cycles, 643 s this session (3.21 s/cycle)
+[modesplit_h350_m1_h0.05_tol1e-07] TD reference: P_inc 1.20191e+00 (FDFD 1.20190e+00, ratio 1.00000); field rel L2 vs FDFD 3.09e-03; last-block change 3.16e-03
+   [modesplit_h350_m1_h0.05_tol1e-07]    50 cyc: rel L2 vs FDFD 1.153e-01  block change 3.16e-01  T_S 0.0005 T_N 0.4397 R 0.5322
+   [modesplit_h350_m1_h0.05_tol1e-07]   100 cyc: rel L2 vs FDFD 5.603e-03  block change 6.39e-03  T_S 0.0003 T_N 0.9679 R 0.0043
+[td:dev_modesplit_h350_m1_h0.05_tol1e-07] 100/200 cycles, 314 s this session (3.14 s/cycle)
+   [modesplit_h350_m1_h0.05_tol1e-07]   150 cyc: rel L2 vs FDFD 4.847e-03  block change 3.73e-03  T_S 0.0003 T_N 0.9679 R 0.0044
+   [modesplit_h350_m1_h0.05_tol1e-07]   200 cyc: rel L2 vs FDFD 4.612e-03  block change 2.44e-03  T_S 0.0003 T_N 0.9679 R 0.0044
+[td:dev_modesplit_h350_m1_h0.05_tol1e-07] 200/200 cycles, 641 s this session (3.21 s/cycle)
+[modesplit_h350_m1_h0.05_tol1e-07] DONE: FDFD {'T': {'S': 0.0002667589559458318, 'N': 0.9678807066614217}, 'R': 0.004361429766382763, 'loss': 0.027491104616249706}
+   window last20: rel L2 4.465e-03 ratio [0.999924064208198, 0.0034040905565921155]  TD-P {'T': {'S': 0.00026720061411431636, 'N': 0.9678893494369855}, 'R': 0.004351658367044542, 'loss': 0.027491791581855662}  FD-P {'T': {'S': 0.00026720167567038884, 'N': 0.9678931947455743}, 'R': 0.004347702775300721, 'loss': 0.02749190080345454}
+   window last100: rel L2 4.381e-03 ratio [0.9999125416950929, 0.0033981814501428094]  TD-P {'T': {'S': 0.00026910598598840454, 'N': 0.9678705189775061}, 'R': 0.004369759548410679, 'loss': 0.02749061548809484}  FD-P {'T': {'S': 0.00026910705511429153, 'N': 0.9678743642112838}, 'R': 0.0043658040285806665, 'loss': 0.02749072470502123}
+   extrapolated (lambda 0.6401, e-fold 22 cyc): rel L2 4.445e-03  TD-P {'T': {'S': 0.00026770769681943235, 'N': 0.9678798933371393}, 'R': 0.004360862595275239, 'loss': 0.027491536370766068}
