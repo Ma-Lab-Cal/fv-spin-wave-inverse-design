@@ -1,0 +1,65 @@
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[NeuralMag] Version 1.0.0[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[NeuralMag] Backend set to 'torch'.[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[NeuralMag] Set default device to 'cuda'.[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[NeuralMag] Set default dtype to 'float64'.[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.7 GHz, spectral radius 3.814e+11 rad/s -> 57 RK4 steps/period (|lam dt| 2.48), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[sweep] a   1.8 (0.011 nW): T_A 0.9321 T_B 0.0016 R 0.0019 loss 0.0644 | A/B +27.6 dB | 2f 1.4e-09 3f 2.3e-09 | window change 9.6e-04 | cone max 0.037 rad | 86s
+[sweep] a   2.2 (0.016 nW): T_A 0.9321 T_B 0.0016 R 0.0019 loss 0.0644 | A/B +27.6 dB | 2f 1.4e-09 3f 4.1e-09 | window change 9.7e-04 | cone max 0.045 rad | 85s
+[sweep] a   2.5 (0.020 nW): T_A 0.9322 T_B 0.0017 R 0.0018 loss 0.0643 | A/B +27.4 dB | 2f 1.4e-09 3f 6.3e-09 | window change 9.7e-04 | cone max 0.051 rad | 85s
+[sweep] a   3.4 (0.038 nW): T_A 0.9320 T_B 0.0021 R 0.0017 loss 0.0642 | A/B +26.5 dB | 2f 1.3e-09 3f 2.0e-08 | window change 9.8e-04 | cone max 0.069 rad | 85s
+[sweep] a   3.8 (0.047 nW): T_A 0.9318 T_B 0.0024 R 0.0017 loss 0.0641 | A/B +25.9 dB | 2f 1.4e-09 3f 3.0e-08 | window change 9.9e-04 | cone max 0.077 rad | 86s
+[sweep] a   4.4 (0.063 nW): T_A 0.9311 T_B 0.0031 R 0.0018 loss 0.0640 | A/B +24.7 dB | 2f 1.4e-09 3f 5.4e-08 | window change 9.9e-04 | cone max 0.089 rad | 86s
+[sweep] a   5.6 (0.102 nW): T_A 0.9281 T_B 0.0059 R 0.0024 loss 0.0636 | A/B +21.9 dB | 2f 1.6e-09 3f 1.5e-07 | window change 1.0e-03 | cone max 0.113 rad | 85s
+[sweep] a   6.3 (0.129 nW): T_A 0.9248 T_B 0.0086 R 0.0033 loss 0.0633 | A/B +20.3 dB | 2f 1.6e-09 3f 2.4e-07 | window change 1.0e-03 | cone max 0.128 rad | 86s
+[sweep] a   7.8 (0.198 nW): T_A 0.9124 T_B 0.0179 R 0.0072 loss 0.0625 | A/B +17.1 dB | 2f 1.3e-09 3f 6.0e-07 | window change 1.1e-03 | cone max 0.157 rad | 86s
+[sweep] a   8.6 (0.241 nW): T_A 0.9023 T_B 0.0251 R 0.0106 loss 0.0620 | A/B +15.6 dB | 2f 1.4e-09 3f 9.2e-07 | window change 1.2e-03 | cone max 0.173 rad | 85s
+[sweep] a   9.3 (0.281 nW): T_A 0.8913 T_B 0.0329 R 0.0143 loss 0.0615 | A/B +14.3 dB | 2f 1.8e-09 3f 1.3e-06 | window change 1.2e-03 | cone max 0.187 rad | 86s
+[sweep] a  11.0 (0.393 nW): T_A 0.8575 T_B 0.0573 R 0.0250 loss 0.0602 | A/B +11.8 dB | 2f 1.7e-09 3f 2.7e-06 | window change 1.5e-03 | cone max 0.218 rad | 86s
+[sweep] a  12.0 (0.467 nW): T_A 0.8342 T_B 0.0749 R 0.0317 loss 0.0593 | A/B +10.5 dB | 2f 4.6e-09 3f 3.8e-06 | window change 2.2e-03 | cone max 0.236 rad | 85s
+[sweep] a  14.0 (0.635 nW): T_A 0.7823 T_B 0.1148 R 0.0455 loss 0.0574 | A/B +8.3 dB | 2f 2.7e-08 3f 6.7e-06 | window change 4.6e-03 | cone max 0.275 rad | 86s
+[sweep] a  15.0 (0.728 nW): T_A 0.7539 T_B 0.1361 R 0.0534 loss 0.0566 | A/B +7.4 dB | 2f 2.1e-08 3f 8.3e-06 | window change 6.4e-03 | cone max 0.296 rad | 86s
+[sweep] a  17.0 (0.932 nW): T_A 0.6918 T_B 0.1813 R 0.0716 loss 0.0552 | A/B +5.8 dB | 2f 1.0e-07 3f 1.1e-05 | window change 1.2e-02 | cone max 0.337 rad | 85s
+[sweep] a  18.0 (1.044 nW): T_A 0.6598 T_B 0.2057 R 0.0797 loss 0.0548 | A/B +5.1 dB | 2f 1.7e-07 3f 1.3e-05 | window change 1.2e-02 | cone max 0.357 rad | 86s
+[sweep] a  20.0 (1.285 nW): T_A 0.6070 T_B 0.2548 R 0.0840 loss 0.0542 | A/B +3.8 dB | 2f 5.0e-08 3f 1.4e-05 | window change 1.2e-02 | cone max 0.394 rad | 86s
+[sweep] a  21.0 (1.414 nW): T_A 0.5893 T_B 0.2754 R 0.0811 loss 0.0542 | A/B +3.3 dB | 2f 1.3e-07 3f 1.5e-05 | window change 1.2e-02 | cone max 0.413 rad | 85s
+[sweep] a  22.5 (1.618 nW): T_A 0.5479 T_B 0.3116 R 0.0857 loss 0.0548 | A/B +2.5 dB | 2f 1.1e-07 3f 1.8e-05 | window change 1.4e-02 | cone max 0.440 rad | 86s
+[sweep] a  22.8 (1.653 nW): T_A 0.5480 T_B 0.3156 R 0.0817 loss 0.0547 | A/B +2.4 dB | 2f 3.5e-07 3f 1.8e-05 | window change 2.7e-02 | cone max 0.444 rad | 85s
+[sweep] a  23.0 (1.689 nW): T_A 0.5632 T_B 0.3124 R 0.0690 loss 0.0554 | A/B +2.6 dB | 2f 1.2e-06 3f 2.0e-05 | window change 4.7e-02 | cone max 0.450 rad | 86s
+[sweep] a  23.2 (1.725 nW): T_A 0.5536 T_B 0.3410 R 0.0453 loss 0.0601 | A/B +2.1 dB | 2f 1.1e-07 3f 2.4e-05 | window change 2.7e-02 | cone max 0.461 rad | 85s
+[sweep] a  23.5 (1.761 nW): T_A 0.4604 T_B 0.4614 R 0.0143 loss 0.0639 | A/B -0.0 dB | 2f 3.0e-07 3f 2.7e-05 | window change 2.2e-02 | cone max 0.464 rad | 86s
+[sweep] a  23.8 (1.798 nW): T_A 0.3537 T_B 0.5833 R -0.0004 loss 0.0635 | A/B -2.2 dB | 2f 1.1e-06 3f 2.9e-05 | window change 3.4e-02 | cone max 0.462 rad | 85s
+[sweep] a  24.0 (1.835 nW): T_A 0.2700 T_B 0.6694 R -0.0019 loss 0.0625 | A/B -3.9 dB | 2f 1.0e-06 3f 3.1e-05 | window change 3.3e-02 | cone max 0.456 rad | 86s
+[sweep] a  24.2 (1.872 nW): T_A 0.2048 T_B 0.7326 R 0.0010 loss 0.0616 | A/B -5.5 dB | 2f 7.8e-07 3f 3.2e-05 | window change 3.0e-02 | cone max 0.452 rad | 85s
+[sweep] a  24.5 (1.910 nW): T_A 0.1532 T_B 0.7817 R 0.0043 loss 0.0609 | A/B -7.1 dB | 2f 6.3e-07 3f 3.4e-05 | window change 2.7e-02 | cone max 0.449 rad | 86s
+[sweep] a  24.8 (1.948 nW): T_A 0.1128 T_B 0.8200 R 0.0069 loss 0.0603 | A/B -8.6 dB | 2f 5.1e-07 3f 3.6e-05 | window change 2.4e-02 | cone max 0.451 rad | 86s
+[sweep] a  25.5 (2.064 nW): T_A 0.0431 T_B 0.8869 R 0.0111 loss 0.0589 | A/B -13.1 dB | 2f 1.7e-07 3f 4.4e-05 | window change 1.3e-02 | cone max 0.465 rad | 85s
+[sweep] a  26.0 (2.143 nW): T_A 0.0218 T_B 0.9078 R 0.0122 loss 0.0582 | A/B -16.2 dB | 2f 1.4e-07 3f 5.1e-05 | window change 8.0e-03 | cone max 0.470 rad | 86s
+[sweep] a  26.5 (2.223 nW): T_A 0.0101 T_B 0.9197 R 0.0126 loss 0.0576 | A/B -19.6 dB | 2f 1.9e-07 3f 5.9e-05 | window change 5.9e-03 | cone max 0.475 rad | 85s
+[sweep] a  27.0 (2.304 nW): T_A 0.0038 T_B 0.9265 R 0.0127 loss 0.0570 | A/B -23.8 dB | 2f 2.3e-07 3f 6.6e-05 | window change 5.6e-03 | cone max 0.479 rad | 86s
+[sweep] a  27.5 (2.387 nW): T_A 0.0011 T_B 0.9298 R 0.0126 loss 0.0564 | A/B -29.1 dB | 2f 2.8e-07 3f 7.5e-05 | window change 6.3e-03 | cone max 0.483 rad | 86s
+[sweep] a  28.0 (2.471 nW): T_A 0.0010 T_B 0.9307 R 0.0124 loss 0.0559 | A/B -29.8 dB | 2f 3.2e-07 3f 8.3e-05 | window change 7.7e-03 | cone max 0.485 rad | 85s
+[sweep] a  28.5 (2.556 nW): T_A 0.0027 T_B 0.9300 R 0.0119 loss 0.0554 | A/B -25.4 dB | 2f 3.4e-07 3f 9.0e-05 | window change 9.4e-03 | cone max 0.487 rad | 86s
+[sweep] a  29.0 (2.642 nW): T_A 0.0059 T_B 0.9277 R 0.0115 loss 0.0550 | A/B -22.0 dB | 2f 4.5e-07 3f 9.7e-05 | window change 1.1e-02 | cone max 0.489 rad | 85s
+[sweep] a  29.5 (2.729 nW): T_A 0.0101 T_B 0.9234 R 0.0119 loss 0.0546 | A/B -19.6 dB | 2f 9.9e-07 3f 1.0e-04 | window change 1.3e-02 | cone max 0.492 rad | 86s
+[sweep] a  30.5 (2.907 nW): T_A 0.0203 T_B 0.9068 R 0.0191 loss 0.0538 | A/B -16.5 dB | 2f 3.6e-06 3f 1.1e-04 | window change 2.3e-02 | cone max 0.493 rad | 85s
+[sweep] a  31.0 (2.998 nW): T_A 0.0257 T_B 0.8944 R 0.0267 loss 0.0532 | A/B -15.4 dB | 2f 4.8e-06 3f 1.2e-04 | window change 3.1e-02 | cone max 0.491 rad | 86s
+[sweep] a  31.5 (3.090 nW): T_A 0.0313 T_B 0.8788 R 0.0375 loss 0.0523 | A/B -14.5 dB | 2f 6.6e-06 3f 1.1e-04 | window change 4.1e-02 | cone max 0.489 rad | 86s
+[sweep] a  32.5 (3.276 nW): T_A 0.0435 T_B 0.8348 R 0.0720 loss 0.0497 | A/B -12.8 dB | 2f 2.3e-05 3f 1.1e-04 | window change 7.2e-02 | cone max 0.486 rad | 85s
+[sweep] a  33.0 (3.371 nW): T_A 0.0508 T_B 0.7983 R 0.1031 loss 0.0478 | A/B -12.0 dB | 2f 5.5e-05 3f 1.2e-04 | window change 9.9e-02 | cone max 0.483 rad | 85s
+[sweep] a  33.5 (3.466 nW): T_A 0.0590 T_B 0.7397 R 0.1560 loss 0.0452 | A/B -11.0 dB | 2f 9.4e-05 3f 1.3e-04 | window change 1.4e-01 | cone max 0.489 rad | 86s
+[sweep] a  34.5 (3.660 nW): T_A 0.0773 T_B 0.7052 R 0.1765 loss 0.0410 | A/B -9.6 dB | 2f 6.9e-05 3f 1.3e-04 | window change 2.3e-01 | cone max 0.486 rad | 85s
+[sweep] a  35.0 (3.758 nW): T_A 0.0883 T_B 0.4964 R 0.3805 loss 0.0347 | A/B -7.5 dB | 2f 1.3e-04 3f 2.0e-04 | window change 3.6e-01 | cone max 0.460 rad | 85s
+[sweep] a  35.5 (3.857 nW): T_A 0.1061 T_B 0.2552 R 0.6093 loss 0.0295 | A/B -3.8 dB | 2f 2.2e-04 3f 3.1e-04 | window change 3.8e-01 | cone max 0.433 rad | 86s
+[sweep] a  36.0 (3.957 nW): T_A 0.1105 T_B 0.2887 R 0.5726 loss 0.0282 | A/B -4.2 dB | 2f 2.3e-04 3f 3.6e-04 | window change 2.7e-01 | cone max 0.430 rad | 85s
+[sweep] a  36.5 (4.057 nW): T_A 0.0720 T_B 0.1400 R 0.7668 loss 0.0212 | A/B -2.9 dB | 2f 3.6e-04 3f 3.9e-04 | window change 3.8e-01 | cone max 0.417 rad | 85s
+NLR_VALIDATE_DONE

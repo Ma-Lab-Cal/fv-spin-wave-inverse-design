@@ -68,7 +68,8 @@ Validation and spectra:
 | `runs/fdopt/td200/summary.json` | the seven channels side by side |
 | `runs/fdopt/spectrum_r40/<device>/`, `runs/fdopt/spectrum_r18/triway3f350sym/` | FDFD spectra of the linear designs |
 | `runs/nlr/router350_paper/validate/` | router validation with 200-cycle integrations (`validate.json`: sweep, linear limit, steps, bursts, spectra; field phasors `x_lo`, `x_hi`, `x_fdfd`) |
-| `runs/nlr/router350_paper/spectrum/` | router spectrum at the two design powers |
+| `runs/nlr/router350_paper/validate_dense/` | the same power sweep at 49 further amplitudes (`validate.json`, `sweep` only; a = 28 repeats a point of `validate/` and reproduces it) |
+| `runs/nlr/router350_paper/spectrum/` | router spectrum at the two design powers: `spectrum.json` 2.40-3.00 GHz at 10 MHz; `spectrum_fine_1.json`, `spectrum_fine_2.json` 2.6-2.8 GHz at 2.5 MHz between those points (2.70 GHz repeated, identical) |
 
 Ports are labeled by face or by function in the files: 1:3 splitter E, N, S (ports 2, 3, 4 of the paper), mode splitter N,
 S (2, 3), demultiplexer BOT, TOP (2, 3), filter out (2), router A, B (2, 3).
@@ -112,9 +113,12 @@ env $(cat runs/fdopt/run17r40/demux_h350/config.env) FREQS=2.6+2.8 python script
 # time-domain check, 200 cycles (H0S=0.05 for the mode splitter)
 env $(cat runs/fdopt/run17r40/demux_h350/config.env) CYCLES=200 REF_CYCLES=200 TD_WINS=20,100 REF_WIN=20 TOL=1e-7 \
   H0S=1.0 python scripts/fdopt/td_validate.py demux_h350 f1 runs/fdopt/run17r40/demux_h350/final_rho.npy out/td
-# router validation, 200 cycles
+# router validation, 200 cycles (validate_dense/: the same command with the amplitudes listed in its validate.json, part "sweep")
 env $(cat runs/nlr/router350_paper/config.env) CYC_V=200 AMPS="1+2+2.8+3+5+7+10+13+16+19+22+25+28+30+32+34+37+40" \
   python scripts/fdopt/nlr_validate.py runs/nlr/router350_paper/final_rho.npy out/router_validate
+# router spectrum at fixed incident power (the design levels), 200 cycles; spectrum_fine_*: FREQS = the keys of those files
+env $(cat runs/nlr/router350_paper/config.env) FREQS=2.40:3.00:0.01 CYC_V=200 P_LO_NW=0.025560326583030223 \
+  P_HI_NW=2.4708759727771845 python scripts/fdopt/nlr_spectrum.py runs/nlr/router350_paper/final_rho.npy out/router_spectrum.json
 ```
 
 The parameterization, the geometric rule and the optimization phases are described in the paper and its Supplemental

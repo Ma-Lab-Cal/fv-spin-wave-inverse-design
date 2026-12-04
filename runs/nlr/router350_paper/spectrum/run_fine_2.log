@@ -1,0 +1,364 @@
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[NeuralMag] Version 1.0.0[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[NeuralMag] Backend set to 'torch'.[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[NeuralMag] Set default device to 'cuda'.[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[NeuralMag] Set default dtype to 'float64'.[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 15:51:21 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.605 GHz, spectral radius 3.815e+11 rad/s -> 59 RK4 steps/period (|lam dt| 2.48), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6050 GHz | L a 2.83 (0.026 nW): A 0.002 B 0.924 R 0.018 C -26.3 dB wc 2.4e-03 | H a 28.60 (2.464 nW): A 0.084 B 0.696 R 0.177 C +9.2 dB wc 1.2e-02 | 265.5 s
+2026-12-03 15:55:46 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 15:55:46 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 15:55:46 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 15:55:46 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 15:55:46 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 15:55:47 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 15:55:47 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 15:55:47 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 15:55:47 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 15:55:47 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.6175 GHz, spectral radius 3.816e+11 rad/s -> 59 RK4 steps/period (|lam dt| 2.47), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6175 GHz | L a 2.82 (0.026 nW): A 0.068 B 0.850 R 0.014 C -11.0 dB wc 2.5e-03 | H a 28.50 (2.465 nW): A 0.071 B 0.715 R 0.171 C +10.0 dB wc 3.2e-02 | 267.1 s
+2026-12-03 16:00:13 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:00:13 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:00:13 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:00:13 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:00:13 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:00:14 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:00:14 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:00:14 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:00:14 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:00:14 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.6325 GHz, spectral radius 3.813e+11 rad/s -> 58 RK4 steps/period (|lam dt| 2.50), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6325 GHz | L a 2.82 (0.026 nW): A 0.449 B 0.425 R 0.052 C +0.2 dB wc 2.1e-03 | H a 28.39 (2.467 nW): A 0.062 B 0.774 R 0.119 C +11.0 dB wc 2.7e-02 | 262.6 s
+2026-12-03 16:04:36 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:04:36 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:04:36 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:04:36 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:04:36 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:04:37 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:04:37 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:04:37 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:04:37 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:04:37 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.645 GHz, spectral radius 3.814e+11 rad/s -> 58 RK4 steps/period (|lam dt| 2.49), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6450 GHz | L a 2.81 (0.026 nW): A 0.541 B 0.332 R 0.066 C +2.1 dB wc 2.6e-03 | H a 28.30 (2.468 nW): A 0.053 B 0.832 R 0.067 C +12.0 dB wc 1.8e-02 | 263.0 s
+2026-12-03 16:08:59 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:08:59 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:08:59 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:08:59 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:08:59 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:09:00 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:09:00 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:09:00 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:09:00 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:09:00 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.6575 GHz, spectral radius 3.815e+11 rad/s -> 58 RK4 steps/period (|lam dt| 2.48), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6575 GHz | L a 2.81 (0.026 nW): A 0.600 B 0.284 R 0.059 C +3.2 dB wc 2.5e-03 | H a 28.22 (2.469 nW): A 0.043 B 0.852 R 0.056 C +13.0 dB wc 1.1e-02 | 262.8 s
+2026-12-03 16:13:22 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:13:22 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:13:22 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:13:22 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:13:22 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:13:22 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:13:22 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:13:22 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:13:23 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:13:23 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.6725 GHz, spectral radius 3.813e+11 rad/s -> 58 RK4 steps/period (|lam dt| 2.46), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6725 GHz | L a 2.80 (0.025 nW): A 0.726 B 0.173 R 0.043 C +6.2 dB wc 1.9e-03 | H a 28.13 (2.470 nW): A 0.029 B 0.887 R 0.033 C +14.9 dB wc 8.3e-03 | 219.1 s
+2026-12-03 16:17:01 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:17:01 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:17:01 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:17:01 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:17:01 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:17:02 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:17:02 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:17:02 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:17:02 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:17:02 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.685 GHz, spectral radius 3.813e+11 rad/s -> 57 RK4 steps/period (|lam dt| 2.49), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6850 GHz | L a 2.80 (0.026 nW): A 0.848 B 0.068 R 0.022 C +10.9 dB wc 1.4e-03 | H a 28.00 (2.459 nW): A 0.015 B 0.913 R 0.019 C +17.9 dB wc 5.4e-03 | 173.0 s
+2026-12-03 16:19:54 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:19:54 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:19:54 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:19:54 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:19:54 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:19:55 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:19:55 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:19:55 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:19:55 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:19:55 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.6975 GHz, spectral radius 3.815e+11 rad/s -> 57 RK4 steps/period (|lam dt| 2.48), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6975 GHz | L a 2.80 (0.026 nW): A 0.929 B 0.005 R 0.002 C +23.0 dB wc 1.0e-03 | H a 28.00 (2.469 nW): A 0.002 B 0.930 R 0.012 C +26.5 dB wc 7.2e-03 | 172.6 s
+2026-12-03 16:22:47 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:22:47 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:22:47 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:22:47 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:22:47 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:22:47 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:22:47 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:22:47 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:22:47 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:22:48 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.7125 GHz, spectral radius 3.813e+11 rad/s -> 57 RK4 steps/period (|lam dt| 2.47), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7125 GHz | L a 2.80 (0.026 nW): A 0.867 B 0.047 R 0.020 C +12.6 dB wc 6.2e-04 | H a 28.00 (2.480 nW): A 0.021 B 0.908 R 0.013 C +16.3 dB wc 1.5e-02 | 173.0 s
+2026-12-03 16:25:40 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:25:40 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:25:40 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:25:40 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:25:40 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:25:40 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:25:40 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:25:40 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:25:40 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:25:41 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.725 GHz, spectral radius 3.814e+11 rad/s -> 56 RK4 steps/period (|lam dt| 2.50), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7250 GHz | L a 2.80 (0.026 nW): A 0.684 B 0.171 R 0.081 C +6.0 dB wc 3.5e-04 | H a 27.90 (2.471 nW): A 0.531 B 0.313 R 0.103 C -2.3 dB wc 6.6e-02 | 211.6 s
+2026-12-03 16:29:12 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:29:12 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:29:12 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:29:12 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:29:12 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:29:12 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:29:12 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:29:12 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:29:12 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:29:12 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.7375 GHz, spectral radius 3.812e+11 rad/s -> 56 RK4 steps/period (|lam dt| 2.49), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7375 GHz | L a 2.80 (0.026 nW): A 0.462 B 0.312 R 0.164 C +1.7 dB wc 1.9e-04 | H a 27.86 (2.472 nW): A 0.615 B 0.225 R 0.107 C -4.4 dB wc 6.9e-02 | 211.3 s
+2026-12-03 16:32:43 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:32:43 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:32:43 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:32:43 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:32:43 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:32:43 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:32:43 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:32:43 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:32:43 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:32:44 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.7525 GHz, spectral radius 3.815e+11 rad/s -> 56 RK4 steps/period (|lam dt| 2.48), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7525 GHz | L a 2.80 (0.026 nW): A 0.235 B 0.447 R 0.259 C -2.8 dB wc 3.5e-04 | H a 27.82 (2.472 nW): A 0.611 B 0.172 R 0.163 C -5.5 dB wc 2.9e-01 | 211.7 s
+2026-12-03 16:36:15 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:36:15 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:36:15 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:36:15 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:36:15 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:36:15 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:36:15 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:36:15 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:36:15 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:36:15 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.765 GHz, spectral radius 3.814e+11 rad/s -> 56 RK4 steps/period (|lam dt| 2.46), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7650 GHz | L a 2.80 (0.026 nW): A 0.104 B 0.518 R 0.318 C -7.0 dB wc 8.8e-04 | H a 27.79 (2.472 nW): A 0.482 B 0.146 R 0.317 C -5.2 dB wc 5.2e-01 | 211.6 s
+2026-12-03 16:39:46 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:39:46 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:39:46 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:39:46 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:39:46 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:39:47 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:39:47 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:39:47 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:39:47 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:39:47 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.7775 GHz, spectral radius 3.815e+11 rad/s -> 55 RK4 steps/period (|lam dt| 2.50), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7775 GHz | L a 2.80 (0.026 nW): A 0.027 B 0.557 R 0.354 C -13.1 dB wc 1.6e-03 | H a 27.76 (2.472 nW): A 0.471 B 0.093 R 0.378 C -7.0 dB wc 6.1e-01 | 208.6 s
+2026-12-03 16:43:15 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:43:15 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:43:15 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:43:15 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:43:15 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:43:15 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:43:15 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:43:15 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:43:15 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:43:16 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.7925 GHz, spectral radius 3.814e+11 rad/s -> 55 RK4 steps/period (|lam dt| 2.48), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7925 GHz | L a 2.80 (0.026 nW): A 0.003 B 0.564 R 0.366 C -22.5 dB wc 2.2e-03 | H a 27.74 (2.472 nW): A 0.870 B 0.014 R 0.054 C -18.0 dB wc 3.2e-01 | 208.3 s
+2026-12-03 16:46:43 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:46:43 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:46:43 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:46:43 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:46:43 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:46:44 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:46:44 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:46:44 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:46:44 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:46:44 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.6125 GHz, spectral radius 3.815e+11 rad/s -> 59 RK4 steps/period (|lam dt| 2.48), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6125 GHz | L a 2.82 (0.026 nW): A 0.021 B 0.902 R 0.015 C -16.3 dB wc 2.6e-03 | H a 28.54 (2.464 nW): A 0.074 B 0.705 R 0.177 C +9.8 dB wc 2.1e-02 | 266.2 s
+2026-12-03 16:51:10 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:51:10 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:51:10 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:51:10 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:51:10 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:51:10 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:51:10 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:51:10 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:51:10 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:51:10 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.625 GHz, spectral radius 3.813e+11 rad/s -> 59 RK4 steps/period (|lam dt| 2.46), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6250 GHz | L a 2.82 (0.026 nW): A 0.237 B 0.654 R 0.033 C -4.4 dB wc 2.9e-03 | H a 28.44 (2.466 nW): A 0.067 B 0.744 R 0.145 C +10.5 dB wc 3.0e-02 | 267.4 s
+2026-12-03 16:55:37 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 16:55:37 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 16:55:37 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 16:55:37 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 16:55:37 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 16:55:37 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 16:55:37 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 16:55:37 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 16:55:37 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 16:55:38 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.6375 GHz, spectral radius 3.815e+11 rad/s -> 58 RK4 steps/period (|lam dt| 2.49), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6375 GHz | L a 2.81 (0.026 nW): A 0.520 B 0.354 R 0.058 C +1.7 dB wc 2.6e-03 | H a 28.35 (2.467 nW): A 0.059 B 0.801 R 0.094 C +11.4 dB wc 2.6e-02 | 262.8 s
+2026-12-03 17:00:00 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:00:00 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:00:00 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:00:00 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:00:00 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:00:00 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:00:00 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:00:00 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:00:00 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:00:01 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.6525 GHz, spectral radius 3.812e+11 rad/s -> 58 RK4 steps/period (|lam dt| 2.48), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6525 GHz | L a 2.81 (0.026 nW): A 0.572 B 0.308 R 0.062 C +2.7 dB wc 2.5e-03 | H a 28.25 (2.468 nW): A 0.047 B 0.843 R 0.062 C +12.6 dB wc 9.4e-03 | 195.8 s
+2026-12-03 17:03:16 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:03:16 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:03:16 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:03:16 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:03:16 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:03:16 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:03:16 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:03:16 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:03:16 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:03:16 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.665 GHz, spectral radius 3.813e+11 rad/s -> 58 RK4 steps/period (|lam dt| 2.47), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6650 GHz | L a 2.80 (0.025 nW): A 0.652 B 0.235 R 0.056 C +4.4 dB wc 2.2e-03 | H a 28.18 (2.469 nW): A 0.036 B 0.872 R 0.042 C +13.8 dB wc 9.4e-03 | 145.6 s
+2026-12-03 17:05:41 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:05:41 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:05:41 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:05:41 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:05:41 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:05:42 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:05:42 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:05:42 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:05:42 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:05:42 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.6775 GHz, spectral radius 3.815e+11 rad/s -> 57 RK4 steps/period (|lam dt| 2.50), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6775 GHz | L a 2.80 (0.025 nW): A 0.776 B 0.130 R 0.035 C +7.8 dB wc 1.7e-03 | H a 28.11 (2.470 nW): A 0.024 B 0.898 R 0.027 C +15.8 dB wc 7.1e-03 | 143.5 s
+2026-12-03 17:08:05 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:08:05 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:08:05 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:08:05 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:08:05 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:08:05 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:08:05 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:08:05 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:08:05 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:08:05 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.6925 GHz, spectral radius 3.815e+11 rad/s -> 57 RK4 steps/period (|lam dt| 2.49), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.6925 GHz | L a 2.80 (0.026 nW): A 0.909 B 0.021 R 0.007 C +16.3 dB wc 1.2e-03 | H a 28.00 (2.465 nW): A 0.006 B 0.925 R 0.014 C +21.6 dB wc 5.9e-03 | 115.1 s
+2026-12-03 17:10:00 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:10:00 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:10:00 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:10:00 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:10:00 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:10:00 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:10:00 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:10:00 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:10:00 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:10:01 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.705 GHz, spectral radius 3.814e+11 rad/s -> 57 RK4 steps/period (|lam dt| 2.47), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7050 GHz | L a 2.80 (0.026 nW): A 0.922 B 0.008 R 0.005 C +20.6 dB wc 8.3e-04 | H a 28.00 (2.475 nW): A 0.003 B 0.928 R 0.013 C +25.6 dB wc 8.2e-03 | 114.7 s
+2026-12-03 17:11:55 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:11:55 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:11:55 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:11:55 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:11:55 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:11:55 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:11:55 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:11:55 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:11:55 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:11:55 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.7175 GHz, spectral radius 3.815e+11 rad/s -> 57 RK4 steps/period (|lam dt| 2.46), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7175 GHz | L a 2.80 (0.026 nW): A 0.805 B 0.091 R 0.040 C +9.5 dB wc 5.0e-04 | H a 27.93 (2.471 nW): A 0.116 B 0.816 R 0.009 C +8.5 dB wc 6.4e-02 | 142.7 s
+2026-12-03 17:14:18 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:14:18 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:14:18 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:14:18 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:14:18 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:14:18 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:14:18 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:14:18 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:14:18 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:14:18 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.7325 GHz, spectral radius 3.814e+11 rad/s -> 56 RK4 steps/period (|lam dt| 2.49), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7325 GHz | L a 2.80 (0.026 nW): A 0.551 B 0.257 R 0.129 C +3.3 dB wc 2.3e-04 | H a 27.88 (2.472 nW): A 0.577 B 0.264 R 0.105 C -3.4 dB wc 5.0e-02 | 140.9 s
+2026-12-03 17:16:39 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:16:39 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:16:39 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:16:39 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:16:39 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:16:39 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:16:39 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:16:39 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:16:39 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:16:39 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.745 GHz, spectral radius 3.816e+11 rad/s -> 56 RK4 steps/period (|lam dt| 2.48), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7450 GHz | L a 2.80 (0.026 nW): A 0.339 B 0.386 R 0.214 C -0.6 dB wc 2.0e-04 | H a 27.84 (2.472 nW): A 0.656 B 0.185 R 0.106 C -5.5 dB wc 1.3e-01 | 140.6 s
+2026-12-03 17:18:59 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:18:59 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:18:59 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:18:59 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:18:59 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:18:59 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:18:59 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:18:59 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:19:00 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:19:00 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.7575 GHz, spectral radius 3.815e+11 rad/s -> 56 RK4 steps/period (|lam dt| 2.47), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7575 GHz | L a 2.80 (0.026 nW): A 0.175 B 0.480 R 0.285 C -4.4 dB wc 5.2e-04 | H a 27.81 (2.472 nW): A 0.560 B 0.164 R 0.221 C -5.3 dB wc 3.9e-01 | 140.9 s
+2026-12-03 17:21:20 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:21:20 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:21:20 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:21:20 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:21:20 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:21:20 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:21:20 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:21:20 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:21:21 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:21:21 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.7725 GHz, spectral radius 3.813e+11 rad/s -> 56 RK4 steps/period (|lam dt| 2.46), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7725 GHz | L a 2.80 (0.026 nW): A 0.051 B 0.545 R 0.343 C -10.3 dB wc 1.3e-03 | H a 27.77 (2.472 nW): A 0.445 B 0.118 R 0.381 C -5.8 dB wc 6.0e-01 | 140.3 s
+2026-12-03 17:23:41 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:23:41 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:23:41 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:23:41 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:23:41 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:23:41 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:23:41 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:23:41 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:23:41 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:23:41 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.785 GHz, spectral radius 3.815e+11 rad/s -> 55 RK4 steps/period (|lam dt| 2.49), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7850 GHz | L a 2.80 (0.026 nW): A 0.006 B 0.565 R 0.364 C -19.5 dB wc 2.0e-03 | H a 27.75 (2.472 nW): A 0.626 B 0.050 R 0.265 C -11.0 dB wc 5.5e-01 | 138.3 s
+2026-12-03 17:25:59 NeuralMag:INFO [1;37;32m[Mesh] 2D, 960 x 138 (size = 1e-08 x 1e-08 x 1e-07)[0m
+2026-12-03 17:25:59 NeuralMag:INFO [1;37;32m[State] Running on device: cuda:0 (dtype = torch.float64, backend = torch)[0m
+2026-12-03 17:25:59 NeuralMag:INFO [1;37;32m[ExchangeField] Register state methods (field: 'h_exchange', energy: 'E_exchange', energy density: 'e_exchange')[0m
+2026-12-03 17:25:59 NeuralMag:INFO [1;37;32m[DemagField] Register state methods (field: 'h_demag', energy: 'E_demag', energy density: 'e_demag')[0m
+2026-12-03 17:25:59 NeuralMag:INFO [1;37;32m[DemagField]: Set up demag tensor[0m
+2026-12-03 17:25:59 NeuralMag:INFO [1;37;32m[ExternalField] Register state methods (field: 'h_bias', energy: 'E_bias', energy density: 'e_bias')[0m
+2026-12-03 17:25:59 NeuralMag:INFO [1;37;32m[TotalField] Register state methods (field: 'h', energy: 'E', energy density: 'e')[0m
+2026-12-03 17:25:59 NeuralMag:INFO [1;37;32m[LLGSolverTorch] Initialize RHS function[0m
+2026-12-03 17:25:59 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation started, initial energy E = -6.33077e-15 J[0m
+2026-12-03 17:25:59 NeuralMag:INFO [1;37;34m[LLGSolverTorch] Relaxation finished, final energy E = -6.33077e-15 J[0m
+[nlr] TD instrument: mesh 960x138, f0 2.7975 GHz, spectral radius 3.813e+11 rad/s -> 55 RK4 steps/period (|lam dt| 2.48), 200 cycles (ramp 10, lock-in last 20), torch.float32
+[nlr-spec] 2.7975 GHz | L a 2.80 (0.026 nW): A 0.010 B 0.557 R 0.364 C -17.3 dB wc 2.4e-03 | H a 27.73 (2.472 nW): A 0.907 B 0.013 R 0.014 C -18.4 dB wc 1.4e-01 | 138.0 s
